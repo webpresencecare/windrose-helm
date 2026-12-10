@@ -26,11 +26,9 @@ final class Plugin {
 	public static function boot(): void {
 		if ( ! is_multisite() ) {
 			// On a single site: only the Make a network screen (Tools) and its notice.
-			add_action( 'init', array( __CLASS__, 'load_textdomain' ) );
 			Network_Maker::init();
 			return;
 		}
-		add_action( 'init', array( __CLASS__, 'load_textdomain' ) );
 		add_action( 'admin_init', array( __CLASS__, 'privacy_policy_content' ) );
 
 		if ( Settings::module_on( 'defaults' ) ) {
@@ -60,15 +58,6 @@ final class Plugin {
 			return;
 		}
 		Settings::defaults();
-	}
-
-	/**
-	 * Loads translations.
-	 *
-	 * @return void
-	 */
-	public static function load_textdomain(): void {
-		load_plugin_textdomain( 'windrose-helm', false, dirname( plugin_basename( WINDROSE_HELM_FILE ) ) . '/languages' );
 	}
 
 	/**

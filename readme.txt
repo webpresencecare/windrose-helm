@@ -4,7 +4,7 @@ Tags: multisite, privacy, block themes, updates, site health
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 8.4
-Stable tag: 0.6.5
+Stable tag: 0.6.6
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -58,6 +58,9 @@ Uninstalling removes the network options of Windrose Helm (switches, blocked hos
 Yes. I write the Windrose plugins and themes with Claude Code, Anthropic's AI coding assistant: I design each feature, test it on real sites and review every release, and every commit written with Claude says so. Independent reviews are welcome on GitHub.
 
 == Changelog ==
+
+= 0.6.6 =
+* Code: translations load through WordPress's own loading (the plugin's Domain Path, WordPress 6.8 and later); the plugin no longer calls load_plugin_textdomain(). Nothing changes on sites.
 
 = 0.6.5 =
 * Make a network keeps its copy of wp-config.php when writing the file fails (before, the copy was deleted, and a write stopped half-way, on a full disk for example, left no good copy). Switch to subdomains makes the same copy before it writes, kept only if the write fails. If the copy cannot be saved (a full disk, for example), neither changes wp-config.php.
