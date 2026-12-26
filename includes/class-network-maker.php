@@ -239,13 +239,12 @@ final class Network_Maker {
 			$warning = wp_strip_all_tags( $created->get_error_message() );
 		}
 
+		// Null: the structure populate_network() gave the main site stays (core's default for networks).
 		$structure = self::structure( $old_structure, $subdomain, $addresses );
 		if ( null !== $structure ) {
 			update_option( 'permalink_structure', $structure );
-			if ( $structure !== $old_structure ) {
-				update_option( Old_Addresses::OPTION, '1' );
-			}
 		}
+		Old_Addresses::remember( $old_structure, (string) get_option( 'permalink_structure', '' ) );
 		delete_option( 'rewrite_rules' );
 
 		// The site is not a network yet in this request: network options go to the network meta table directly.

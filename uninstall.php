@@ -1,7 +1,7 @@
 <?php
 /**
  * Uninstall Windrose Helm: removes its network options (switches, blocked hosts, request log, recommended plugins list, set-up state), the main site's
- * old-address redirect switch (Make a network) and cached update checks.
+ * old address structure (Make a network) and cached update checks.
  *
  * @package Windrose\Helm
  */

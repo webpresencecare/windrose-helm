@@ -67,6 +67,119 @@ class NetworkMakerTest extends WP_UnitTestCase {
 		$this->assertSame( '', Old_Addresses::target( '' ) );
 	}
 
+	public function test_old_post_addresses_are_found_after_wordpress_default_for_networks(): void {
+		// Before the conversion: /%postname%/. After it, core's default for a subdirectory network.
+		$this->set_permalink_structure( '/blog/%year%/%monthnum%/%day%/%postname%/' );
+		$post = self::factory()->post->create(
+			array(
+				'post_name'   => 'welcome',
+				'post_status' => 'publish',
+				'post_date'   => '2025-03-04 10:00:00',
+			)
+		);
+		self::factory()->post->create(
+			array(
+				'post_name'   => 'unseen',
+				'post_status' => 'draft',
+			)
+		);
+		$this->assertSame( '', Old_Addresses::target( 'welcome/' ), 'Nothing is known about the structure before.' );
+
+		Old_Addresses::remember( '/%postname%/', '/blog/%year%/%monthnum%/%day%/%postname%/' );
+		$this->assertSame( '/%postname%/', get_option( Old_Addresses::OPTION ) );
+		$this->assertSame( home_url( '/blog/2025/03/04/welcome/' ), Old_Addresses::target( 'welcome/' ) );
+		$this->assertSame( home_url( '/blog/2025/03/04/welcome/' ), Old_Addresses::target( '/welcome' ) );
+		$this->assertSame( '', Old_Addresses::target( 'missing/' ) );
+		$this->assertSame( '', Old_Addresses::target( 'unseen/' ), 'A draft has no address to send anyone to.' );
+		$this->assertSame( '', Old_Addresses::target( 'elsewhere/welcome/' ), 'Not the address the post had.' );
+		$this->assertSame( '', Old_Addresses::target( 'blog/2025/03/04/welcome/' ), 'Already the new address.' );
+		$this->assertSame( get_permalink( $post ), Old_Addresses::target( 'welcome/' ) );
+
+		// The exact post, where WordPress's own guess takes the first whose name starts the same way.
+		$longer = self::factory()->post->create(
+			array(
+				'post_name'   => 'welcome-back',
+				'post_status' => 'publish',
+				'post_date'   => '2025-05-06 10:00:00',
+			)
+		);
+		$this->assertSame( get_permalink( $post ), Old_Addresses::target( 'welcome/' ) );
+		$this->assertSame( get_permalink( $longer ), Old_Addresses::target( 'welcome-back/' ) );
+	}
+
+	public function test_old_dated_and_numbered_addresses_are_found_only_when_they_are_the_posts_own(): void {
+		$this->set_permalink_structure( '/blog/%postname%/' );
+		$post = self::factory()->post->create(
+			array(
+				'post_name'   => 'welcome',
+				'post_status' => 'publish',
+				'post_date'   => '2025-03-04 10:00:00',
+			)
+		);
+		// A subdomain network with core's default: no /blog, the dates are new in the address.
+		$this->set_permalink_structure( '/%year%/%monthnum%/%day%/%postname%/' );
+		update_option( Old_Addresses::OPTION, '/archives/%post_id%' );
+		// WordPress's own guess goes by the post name: it has nothing for an address that held the post's ID.
+		$this->go_to( home_url( "/archives/$post" ) );
+		$this->assertTrue( is_404() );
+		$this->assertFalse( redirect_guess_404_permalink() );
+		$this->assertSame( home_url( '/2025/03/04/welcome/' ), Old_Addresses::target( "archives/$post" ) );
+		$this->assertSame( '', Old_Addresses::target( 'archives/999999' ) );
+		$this->assertSame( '', Old_Addresses::target( "archive/$post" ) );
+
+		// An old structure that already started with /blog, and a post named like one of WordPress's folders.
+		update_option( Old_Addresses::OPTION, '/blog/%postname%/' );
+		$this->assertSame( home_url( '/2025/03/04/welcome/' ), Old_Addresses::target( 'blog/welcome/' ) );
+		$tips = self::factory()->post->create(
+			array(
+				'post_name'   => 'wp-cli-tips',
+				'post_status' => 'publish',
+				'post_date'   => '2025-03-05 10:00:00',
+			)
+		);
+		$this->assertSame( get_permalink( $tips ), Old_Addresses::target( 'blog/wp-cli-tips/' ) );
+		$this->assertSame( '', Old_Addresses::target( 'wp-content/uploads/2025/03/missing.jpg' ) );
+		$this->assertSame( '', Old_Addresses::target( 'wp-includes' ) );
+
+		// A post name in another script: stored as codes in small letters, often asked for in capitals.
+		update_option( Old_Addresses::OPTION, '/%postname%/' );
+		$arabic = self::factory()->post->create(
+			array(
+				'post_title'  => 'مرحبا',
+				'post_status' => 'publish',
+				'post_date'   => '2025-03-06 10:00:00',
+			)
+		);
+		$name   = (string) get_post_field( 'post_name', $arabic );
+		$this->assertSame( strtolower( $name ), $name );
+		$this->assertStringContainsString( '%d9%85', $name );
+		$this->assertSame( get_permalink( $arabic ), Old_Addresses::target( strtoupper( $name ) . '/' ) );
+		$this->assertSame( get_permalink( $arabic ), Old_Addresses::target( $name . '/' ) );
+		$this->assertSame( get_permalink( $post ), Old_Addresses::target( 'Welcome/' ), 'Capitals in a plain name too.' );
+
+		update_option( Old_Addresses::OPTION, '/%year%/%postname%.html' );
+		$this->assertSame( home_url( '/2025/03/04/welcome/' ), Old_Addresses::target( '2025/welcome.html' ) );
+		$this->assertSame( '', Old_Addresses::target( '2024/welcome.html' ), 'Another year: not this post\'s old address.' );
+	}
+
+	public function test_what_is_kept_of_the_structure_before_the_conversion(): void {
+		Old_Addresses::remember( '', '/blog/%year%/%monthnum%/%day%/%postname%/' );
+		$this->assertSame( '', (string) get_option( Old_Addresses::OPTION, '' ), 'Plain addresses go on working: nothing to keep.' );
+		Old_Addresses::remember( '/%postname%/', '/%postname%/' );
+		$this->assertSame( '', (string) get_option( Old_Addresses::OPTION, '' ), 'Unchanged (a subdomain network that keeps its structure).' );
+		Old_Addresses::remember( '/%postname%/', '/blog/%postname%/' );
+		$this->assertSame( '/%postname%/', Old_Addresses::old_structure() );
+
+		// A network made before the structure was kept: 1, and the structure today tells the one before.
+		update_option( Old_Addresses::OPTION, '1' );
+		$this->set_permalink_structure( '/blog/%postname%/' );
+		$this->assertSame( '/%postname%/', Old_Addresses::old_structure() );
+		$this->set_permalink_structure( '/%postname%/' );
+		$this->assertSame( '', Old_Addresses::old_structure() );
+		update_option( Old_Addresses::OPTION, 'not a structure' );
+		$this->assertSame( '', Old_Addresses::old_structure() );
+	}
+
 	public function test_the_redirect_is_only_hooked_after_a_conversion_on_the_main_site(): void {
 		remove_all_actions( 'template_redirect' );
 		Old_Addresses::init();

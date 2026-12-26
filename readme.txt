@@ -4,7 +4,7 @@ Tags: multisite, privacy, block themes, updates, site health
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 8.4
-Stable tag: 0.6.10
+Stable tag: 0.6.11
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -59,6 +59,9 @@ Uninstalling removes the network options of Windrose Helm (switches, blocked hos
 Yes. I write the Windrose plugins and themes with Claude Code, Anthropic's AI coding assistant: I design each feature, test it on real sites and review every release, and every commit written with Claude says so. Independent reviews are welcome on GitHub.
 
 == Changelog ==
+
+= 0.6.11 =
+* Make a network: old post addresses are redirected to the exact post after either choice for the post addresses. After "WordPress's default for networks" the redirect was left to WordPress's own guess, which goes by the start of the post name and has nothing for addresses that held the post's ID. Networks already made with "Keep the current structure" work as before.
 
 = 0.6.10 =
 * Set up: the reminder shown until Set up is finished no longer says that the Windrose Suite installed the network, because it also shows after Make a network.

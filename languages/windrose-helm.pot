@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-26T05:46:02+01:00\n"
-"Project-Id-Version: Windrose Helm 0.6.10\n"
+"POT-Creation-Date: 2026-12-26T09:14:43+01:00\n"
+"Project-Id-Version: Windrose Helm 0.6.11\n"
 "Report-Msgid-Bugs-To: https://github.com/webpresencecare/windrose-helm/issues\n"
 "X-Domain: windrose-helm\n"
 "X-Generator: WP-CLI 3.1.0-alpha-909b036\n"
@@ -558,8 +558,8 @@ msgstr ""
 
 #: includes/class-network-maker.php:72
 #: includes/class-network-maker.php:105
-#: includes/class-network-maker.php:520
-#: includes/class-network-maker.php:587
+#: includes/class-network-maker.php:519
+#: includes/class-network-maker.php:586
 msgid "Make this site a network"
 msgstr ""
 
@@ -605,127 +605,127 @@ msgstr ""
 msgid "Subdomains are not possible for this site’s address (a folder, localhost or an IP address)."
 msgstr ""
 
-#: includes/class-network-maker.php:543
+#: includes/class-network-maker.php:542
 msgid "A network holds several sites (for example one per language) that share WordPress, its plugins and themes, and the user accounts. This site becomes the network’s main site; its content stays as it is. You become the network’s administrator (super admin)."
 msgstr ""
 
-#: includes/class-network-maker.php:544
+#: includes/class-network-maker.php:543
 msgid "WordPress changes its configuration file (wp-config.php) and its rewrite rules (.htaccess). If it may not write them, the next screen shows the lines to add. After that, log in again: Windrose Helm’s Set up screen then offers languages, plugins and privacy."
 msgstr ""
 
-#: includes/class-network-maker.php:549
-#: includes/class-network-maker.php:551
+#: includes/class-network-maker.php:548
+#: includes/class-network-maker.php:550
 msgid "Addresses of the sites"
 msgstr ""
 
 #. translators: %s: example address.
-#: includes/class-network-maker.php:552
+#: includes/class-network-maker.php:551
 #: build/setup/index.js:9
 #, js-format,php-format
 msgid "Subdirectories, for example %s"
 msgstr ""
 
 #. translators: %s: example address.
-#: includes/class-network-maker.php:553
+#: includes/class-network-maker.php:552
 #: build/setup/index.js:10
 #, js-format,php-format
 msgid "Subdomains, for example %s"
 msgstr ""
 
-#: includes/class-network-maker.php:558
+#: includes/class-network-maker.php:557
 msgid "Subdomains need a wildcard DNS record (*) pointing to this website and an HTTPS certificate covering the subdomains: set them up with your host first."
 msgstr ""
 
-#: includes/class-network-maker.php:559
+#: includes/class-network-maker.php:558
 msgid "Subdomains are not possible here: the site is in a folder, or its address is localhost or an IP address."
 msgstr ""
 
-#: includes/class-network-maker.php:564
+#: includes/class-network-maker.php:563
 msgid "For subdomains: the wildcard DNS record exists."
 msgstr ""
 
-#: includes/class-network-maker.php:569
-#: includes/class-network-maker.php:571
+#: includes/class-network-maker.php:568
+#: includes/class-network-maker.php:570
 msgid "Post addresses of this site"
 msgstr ""
 
-#: includes/class-network-maker.php:572
+#: includes/class-network-maker.php:571
 msgid "With subdirectories, the main site’s post addresses start with /blog, so they can never clash with the address of a site. Old addresses are redirected to the new ones. Pages keep their addresses."
 msgstr ""
 
 #. translators: %s: permalink structure.
-#: includes/class-network-maker.php:573
+#: includes/class-network-maker.php:572
 #, php-format
 msgid "Keep the current structure, with /blog in front: %s"
 msgstr ""
 
 #. translators: %s: permalink structure.
-#: includes/class-network-maker.php:573
+#: includes/class-network-maker.php:572
 msgid "Keep the current structure"
 msgstr ""
 
 #. translators: %s: permalink structure.
-#: includes/class-network-maker.php:574
+#: includes/class-network-maker.php:573
 #, php-format
 msgid "WordPress’s default for networks: %s"
 msgstr ""
 
 #. translators: %s: permalink structure.
-#: includes/class-network-maker.php:575
+#: includes/class-network-maker.php:574
 #, php-format
 msgid "Now: %s. With subdomains, the current structure is kept as it is."
 msgstr ""
 
 #. translators: %s: permalink structure.
-#: includes/class-network-maker.php:575
+#: includes/class-network-maker.php:574
 msgid "plain (?p=123)"
 msgstr ""
 
-#: includes/class-network-maker.php:579
+#: includes/class-network-maker.php:578
 msgid "Network title"
 msgstr ""
 
-#: includes/class-network-maker.php:583
+#: includes/class-network-maker.php:582
 msgid "Backup"
 msgstr ""
 
-#: includes/class-network-maker.php:584
+#: includes/class-network-maker.php:583
 msgid "I have a backup of the files and the database of this site."
 msgstr ""
 
-#: includes/class-network-maker.php:600
+#: includes/class-network-maker.php:599
 msgid "This site is now the main site of a network."
 msgstr ""
 
 #. translators: %s: file name of the copy of wp-config.php.
-#: includes/class-network-maker.php:609
+#: includes/class-network-maker.php:608
 #, php-format
 msgid "WordPress could not finish writing wp-config.php, so the file may be broken. First replace it with its copy %s (by FTP or your host’s file manager), then add the lines below."
 msgstr ""
 
-#: includes/class-network-maker.php:620
+#: includes/class-network-maker.php:619
 msgid "WordPress could not change wp-config.php. Add these lines to it, above the line “/* That’s all, stop editing! */”, then log in again:"
 msgstr ""
 
-#: includes/class-network-maker.php:629
+#: includes/class-network-maker.php:628
 msgid "This server runs Nginx: add these rules to the site’s server configuration (or ask your host to). Until then, the other sites of the network cannot be reached."
 msgstr ""
 
-#: includes/class-network-maker.php:630
+#: includes/class-network-maker.php:629
 msgid "WordPress could not write the network rules into .htaccess. Replace WordPress’s rules there with these (or give them to your host):"
 msgstr ""
 
 #. translators: %s: file names.
-#: includes/class-network-maker.php:641
+#: includes/class-network-maker.php:640
 #, php-format
 msgid "Copies of the files as they were before were saved next to them, as a backup: %s. Once everything works (the site, logging in, Network Admin), delete them: the copy of wp-config.php holds the database password."
 msgstr ""
 
-#: includes/class-network-maker.php:651
+#: includes/class-network-maker.php:650
 msgid "WordPress asks everyone to log in again after this change. Then Windrose Helm’s Set up screen opens: languages, plugins, privacy."
 msgstr ""
 
-#: includes/class-network-maker.php:653
+#: includes/class-network-maker.php:652
 msgid "Log in again"
 msgstr ""
 
