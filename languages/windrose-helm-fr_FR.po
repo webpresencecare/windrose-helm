@@ -1,0 +1,1637 @@
+# French translation of Windrose Helm 0.6.11.
+# This file is distributed under the same license as the plugin (GPL-2.0-or-later).
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-12-26 08:21:19+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fr_FR\n"
+"Project-Id-Version: Windrose Helm 0.6.11\n"
+"X-Domain: windrose-helm\n"
+
+#: includes/class-setup.php:469
+msgid "wp-config.php does not hold the expected SUBDOMAIN_INSTALL line, so WordPress does not change it. Change it yourself if you want subdomains (WordPress documentation, “Multisite Network Administration”: Switching network types)."
+msgstr "wp-config.php ne contient pas la ligne SUBDOMAIN_INSTALL attendue ; WordPress ne modifie donc pas le fichier. Modifiez-la vous-même si vous voulez des sous-domaines (documentation de WordPress, « Multisite Network Administration » : Switching network types)."
+
+#: includes/class-setup.php:465
+msgid "WordPress cannot change wp-config.php here. To use subdomains, change SUBDOMAIN_INSTALL to true in wp-config.php yourself and replace the rewrite rules (WordPress documentation, “Multisite Network Administration”: Switching network types)."
+msgstr "WordPress ne peut pas modifier wp-config.php ici. Pour utiliser des sous-domaines, passez vous-même SUBDOMAIN_INSTALL à true dans wp-config.php et remplacez les règles de réécriture (documentation de WordPress, « Multisite Network Administration » : Switching network types)."
+
+#: includes/class-setup.php:199
+msgid "A few choices are left for this network: addresses, languages, plugins, privacy."
+msgstr "Il reste quelques choix à faire pour ce réseau : adresses, langues, extensions, confidentialité."
+
+#. translators: 1: Plugin name, 2: PHP version the new plugin version needs, 3:
+#. PHP version of this server.
+#: common/includes/class-updater.php:380
+msgid "%1$s was not updated: the new version needs PHP %2$s or newer, and this server runs PHP %3$s."
+msgstr "L’extension %1$s n’a pas été mise à jour : la nouvelle version nécessite PHP %2$s ou une version ultérieure, et ce serveur utilise PHP %3$s."
+
+#. translators: 1: Plugin name, 2: WordPress version the new plugin version
+#. needs, 3: WordPress version of this site.
+#: common/includes/class-updater.php:368
+msgid "%1$s was not updated: the new version needs WordPress %2$s or newer, and this site runs WordPress %3$s."
+msgstr "L’extension %1$s n’a pas été mise à jour : la nouvelle version nécessite WordPress %2$s ou une version ultérieure, et ce site utilise WordPress %3$s."
+
+#: build/setup/index.js:21
+msgid "Next"
+msgstr "Suivant"
+
+#: build/setup/index.js:21
+msgid "Back"
+msgstr "Retour"
+
+#. translators: 1: step number, 2: step name.
+#: build/setup/index.js:21
+msgid "%1$d. %2$s"
+msgstr "%1$d. %2$s"
+
+#: build/setup/index.js:20
+msgid "Set up steps"
+msgstr "Étapes de la configuration"
+
+#: build/setup/index.js:20
+msgid "The network rules could not be written into .htaccess: until WordPress’s rules there are replaced with these, the other sites of the network cannot be reached."
+msgstr "Les règles du réseau n’ont pas pu être écrites dans .htaccess : tant que les règles de WordPress n’y sont pas remplacées par celles-ci, les autres sites du réseau sont inaccessibles."
+
+#: build/setup/index.js:20
+msgid "This server runs Nginx: until these rules are in the site’s server configuration, the other sites of the network cannot be reached."
+msgstr "Ce serveur utilise Nginx : tant que ces règles ne sont pas dans la configuration serveur du site, les autres sites du réseau sont inaccessibles."
+
+#: build/setup/index.js:20
+msgid "Sites"
+msgstr "Sites"
+
+#: build/setup/index.js:20
+msgid "Go to Windrose Helm"
+msgstr "Aller à Windrose Helm"
+
+#: build/setup/index.js:20
+msgid "Skip this one and go on"
+msgstr "Ignorer cette tâche et continuer"
+
+#: build/setup/index.js:20
+msgid "Try again"
+msgstr "Réessayer"
+
+#: build/setup/index.js:20
+msgid "Setting up the network"
+msgstr "Configuration du réseau"
+
+#: build/setup/index.js:20
+msgid "The network is set up"
+msgstr "Le réseau est configuré"
+
+#. translators: 1: task, 2: error message.
+#: build/setup/index.js:20
+msgid "%1$s failed: %2$s"
+msgstr "Échec de « %1$s » : %2$s"
+
+#: build/setup/index.js:19
+msgid "The network is set up."
+msgstr "Le réseau est configuré."
+
+#. translators: %s: language name.
+#: build/setup/index.js:19
+msgid "%s: the address can only use lowercase letters (a-z), numbers and hyphens."
+msgstr "%s : l’adresse ne peut contenir que des lettres minuscules (a-z), des chiffres et des tirets."
+
+#. translators: 1: language name, 2: address part.
+#: build/setup/index.js:18
+msgid "%1$s: the address “%2$s” is already used."
+msgstr "%1$s : l’adresse « %2$s » est déjà utilisée."
+
+#. translators: %s: language name.
+#: build/setup/index.js:17
+msgid "%s: give the site a title."
+msgstr "%s : donnez un titre au site."
+
+#: build/setup/index.js:16
+msgid "Give the main site a title."
+msgstr "Donnez un titre au site principal."
+
+#: build/setup/index.js:16
+msgid "Multilingual: add at least one other language, or switch multilingual off."
+msgstr "Multilingue : ajoutez au moins une autre langue, ou désactivez le multilingue."
+
+#: build/setup/index.js:16
+msgid "Subdomains: confirm that every subdomain reaches this website (wildcard DNS), or keep subdirectories."
+msgstr "Sous-domaines : confirmez que chaque sous-domaine mène à ce site (DNS générique), ou gardez les sous-répertoires."
+
+#: build/setup/index.js:16 build/setup/index.js:20
+msgid "Rewrite rules"
+msgstr "Règles de réécriture"
+
+#: build/setup/index.js:16
+msgid "WordPress could not write the rewrite rules for subdomains into .htaccess. Replace WordPress’s rules there with these (or give them to your host):"
+msgstr "WordPress n’a pas pu écrire les règles de réécriture des sous-domaines dans .htaccess. Remplacez-y les règles de WordPress par celles-ci (ou transmettez-les à votre hébergeur) :"
+
+#: build/setup/index.js:16
+msgid "Skipped"
+msgstr "Ignorée"
+
+#. translators: %s: error message.
+#: build/setup/index.js:16
+msgid "Failed: %s"
+msgstr "Échec : %s"
+
+#: build/setup/index.js:15
+msgid "Done"
+msgstr "Terminée"
+
+#: build/setup/index.js:15
+msgid "“Set up the network” does the following, one after the other:"
+msgstr "« Configurer le réseau » effectue les opérations suivantes, l’une après l’autre :"
+
+#: build/setup/index.js:15
+msgid "Afterwards this screen closes for good. Everything stays changeable in Network Admin: Sites, Plugins, Settings and the Windrose screens."
+msgstr "Cet écran se ferme ensuite définitivement. Tout reste modifiable dans l’Admin du réseau : Sites, Extensions, Réglages et les écrans Windrose."
+
+#: build/setup/index.js:15
+msgid "Privacy: each switch turned on blocks what it names. All on is recommended; each can be changed later in Windrose Helm, Privacy"
+msgstr "Confidentialité : chaque interrupteur activé bloque ce qu’il nomme. Il est recommandé de tous les activer ; chacun reste modifiable ensuite dans Windrose Helm, Confidentialité"
+
+#: build/setup/index.js:15
+msgid "No request goes to wordpress.org: updates of WordPress, plugins and themes are manual, and the directories and language downloads are not available. Windrose components still update from GitHub."
+msgstr "Aucune requête n’est envoyée à wordpress.org : les mises à jour de WordPress, des extensions et des thèmes sont manuelles, et les répertoires ainsi que les téléchargements de langues ne sont pas disponibles. Les composants Windrose se mettent toujours à jour depuis GitHub."
+
+#: build/setup/index.js:15
+msgid "WordPress checks wordpress.org for updates and can install plugins, themes and languages from it. Windrose components update from GitHub either way."
+msgstr "WordPress vérifie les mises à jour sur wordpress.org et peut en installer des extensions, des thèmes et des langues. Les composants Windrose se mettent à jour depuis GitHub dans tous les cas."
+
+#: build/setup/index.js:15
+msgid "Use wordpress.org (updates, plugin and theme directories, languages)"
+msgstr "Utiliser wordpress.org (mises à jour, répertoires d’extensions et de thèmes, langues)"
+
+#. translators: %s: plugin name.
+#: build/setup/index.js:15
+msgid "%s (installed only: activate it on the sites that need it)"
+msgstr "%s (installée uniquement : activez-la sur les sites qui en ont besoin)"
+
+#: build/setup/index.js:14
+msgid "Plugins cannot be installed from wordpress.org here (switched off, or WordPress may not write files)."
+msgstr "Les extensions ne peuvent pas être installées depuis wordpress.org ici (wordpress.org est désactivé, ou WordPress ne peut pas écrire de fichiers)."
+
+#: build/setup/index.js:14
+msgid "Allow every site to use network media (sites created later are allowed in Windrose Anchors, Sites)"
+msgstr "Autoriser tous les sites à utiliser les médias du réseau (les sites créés plus tard s’autorisent dans Windrose Anchors, Sites)"
+
+#: build/setup/index.js:14
+msgid "Images and files of the main site can be shared with the other sites, each with its own alternative text and caption."
+msgstr "Les images et les fichiers du site principal peuvent être partagés avec les autres sites, chacun avec son propre texte alternatif et sa propre légende."
+
+#: build/setup/index.js:14
+msgid "Network media (Windrose Anchors)"
+msgstr "Médias du réseau (Windrose Anchors)"
+
+#. translators: %s: language name.
+#: build/setup/index.js:14
+msgid "Remove %s"
+msgstr "Retirer %s"
+
+#. translators: %s: language name.
+#: build/setup/index.js:13
+msgid "Title of the %s site"
+msgstr "Titre du site en %s"
+
+#. translators: %s: language name.
+#: build/setup/index.js:12
+msgid "Address of the %s site"
+msgstr "Adresse du site en %s"
+
+#: build/setup/index.js:11
+msgid "Add a language"
+msgstr "Ajouter une langue"
+
+#: build/setup/index.js:11
+msgid "Title of the main site"
+msgstr "Titre du site principal"
+
+#: build/setup/index.js:11
+msgid "Installs Multisite Language Switcher from wordpress.org, activates Windrose Sabir, creates one site per language below and links them as translations of each other (a language group, with the main site as source)."
+msgstr "Installe Multisite Language Switcher depuis wordpress.org, active Windrose Sabir, crée un site par langue ci-dessous et les relie comme traductions les uns des autres (un groupe de langues, avec le site principal comme source)."
+
+#: build/setup/index.js:11
+msgid "Multilingual: one site per language"
+msgstr "Multilingue : un site par langue"
+
+#: build/setup/index.js:11
+msgid "For a multilingual network, Windrose Sabir must be installed first (it is not on wordpress.org): upload it in Network Admin, Plugins, Add Plugin, without activating it, then come back here."
+msgstr "Pour un réseau multilingue, Windrose Sabir doit d’abord être installée (elle n’est pas sur wordpress.org) : téléversez-la dans Admin du réseau, Extensions, Ajouter une extension, sans l’activer, puis revenez ici."
+
+#: build/setup/index.js:11
+msgid "Also the default language of new sites."
+msgstr "C’est aussi la langue par défaut des nouveaux sites."
+
+#: build/setup/index.js:11
+msgid "Language of the main site"
+msgstr "Langue du site principal"
+
+#: build/setup/index.js:11
+msgid "Languages cannot be downloaded here (wordpress.org is switched off, or WordPress may not write files): only the installed languages are offered."
+msgstr "Les langues ne peuvent pas être téléchargées ici (wordpress.org est désactivé, ou WordPress ne peut pas écrire de fichiers) : seules les langues installées sont proposées."
+
+#. translators: %s: domain.
+#: build/setup/index.js:11
+msgid "Every subdomain of %s reaches this website (a wildcard DNS record, *, set up with my host)"
+msgstr "Chaque sous-domaine de %s mène à ce site (un enregistrement DNS générique, *, configuré avec mon hébergeur)"
+
+#: build/setup/index.js:8
+msgid "Subdomains need a wildcard DNS record (*) for your domain pointing to this website, and an HTTPS certificate that covers the subdomains. Set them up with your host before choosing subdomains; subdirectories need nothing more."
+msgstr "Les sous-domaines nécessitent un enregistrement DNS générique (*) pour votre domaine pointant vers ce site, et un certificat HTTPS couvrant les sous-domaines. Configurez-les avec votre hébergeur avant de choisir les sous-domaines ; les sous-répertoires ne demandent rien de plus."
+
+#: build/setup/index.js:8
+msgid "Addresses of new sites"
+msgstr "Adresses des nouveaux sites"
+
+#: build/setup/index.js:8
+msgid "Each site of the network gets its own address. Set up can switch to subdomains only while the network has one site; later, a switch means changing wp-config.php, the rewrite rules and the address of every site by hand."
+msgstr "Chaque site du réseau reçoit sa propre adresse. La configuration ne peut passer aux sous-domaines que tant que le réseau compte un seul site ; plus tard, ce changement impose de modifier à la main wp-config.php, les règles de réécriture et l’adresse de chaque site."
+
+#: build/setup/index.js:8
+msgid "Save privacy and wordpress.org choices"
+msgstr "Enregistrer les choix de confidentialité et de wordpress.org"
+
+#. translators: %s: plugin name.
+#: build/setup/index.js:8
+msgid "Activate %s"
+msgstr "Activer %s"
+
+#. translators: %s: plugin name.
+#: build/setup/index.js:7
+msgid "Install %s"
+msgstr "Installer %s"
+
+#. translators: %s: plugin name.
+#: build/setup/index.js:6
+msgid "Install and network-activate %s"
+msgstr "Installer et activer sur le réseau %s"
+
+#: build/setup/index.js:5
+msgid "Allow every site to use network media"
+msgstr "Autoriser tous les sites à utiliser les médias du réseau"
+
+#: build/setup/index.js:5
+msgid "Activate Windrose Anchors"
+msgstr "Activer Windrose Anchors"
+
+#: build/setup/index.js:5
+msgid "Link the languages (a Windrose Sabir language group), and WordPress’s first post, sample page and privacy page as translations"
+msgstr "Relier les langues (un groupe de langues Windrose Sabir), ainsi que le premier article, la page d’exemple et la page de confidentialité de WordPress comme traductions"
+
+#. translators: 1: language name, 2: address part.
+#: build/setup/index.js:5
+msgid "Create the %1$s site (%2$s)"
+msgstr "Créer le site en %1$s (%2$s)"
+
+#: build/setup/index.js:4
+msgid "Activate Windrose Sabir"
+msgstr "Activer Windrose Sabir"
+
+#: build/setup/index.js:4
+msgid "Install Multisite Language Switcher from wordpress.org"
+msgstr "Installer Multisite Language Switcher depuis wordpress.org"
+
+#: build/setup/index.js:4
+msgid "Activate Multisite Language Switcher"
+msgstr "Activer Multisite Language Switcher"
+
+#. translators: %s: language name.
+#: build/setup/index.js:4
+msgid "Main site in %s"
+msgstr "Site principal en %s"
+
+#. translators: 1: language name, 2: site title.
+#: build/setup/index.js:3
+msgid "Main site in %1$s, titled “%2$s”"
+msgstr "Site principal en %1$s, intitulé « %2$s »"
+
+#. translators: %s: language name.
+#: build/setup/index.js:2
+msgid "Download %s"
+msgstr "Télécharger %s"
+
+#: build/setup/index.js:1
+msgid "Use subdomains for new sites"
+msgstr "Utiliser des sous-domaines pour les nouveaux sites"
+
+#: build/setup/index.js:1
+msgid "Review"
+msgstr "Récapitulatif"
+
+#: build/setup/index.js:1
+msgid "Plugins"
+msgstr "Extensions"
+
+#: build/setup/index.js:1
+msgid "Addresses"
+msgstr "Adresses"
+
+#: build/admin/index.js:243
+msgid "Settings saved. They apply from the next page load."
+msgstr "Réglages enregistrés. Ils s’appliquent à partir du prochain chargement de page."
+
+#: build/admin/index.js:243
+msgid "Overview"
+msgstr "Vue d’ensemble"
+
+#: build/admin/index.js:243
+msgid "Restore"
+msgstr "Rétablir"
+
+#: build/admin/index.js:243
+msgid "Default list restored."
+msgstr "Liste par défaut rétablie."
+
+#: build/admin/index.js:243
+msgid "Your changes to the list are replaced by the list that comes with Windrose Helm. Installed plugins stay installed."
+msgstr "Vos modifications de la liste sont remplacées par la liste fournie avec Windrose Helm. Les extensions installées restent installées."
+
+#: build/admin/index.js:243
+msgid "Restore the default list?"
+msgstr "Rétablir la liste par défaut ?"
+
+#: build/admin/index.js:243
+msgid "This plugin is already in the list."
+msgstr "Cette extension est déjà dans la liste."
+
+#: build/admin/index.js:243
+msgid "The list is empty."
+msgstr "La liste est vide."
+
+#: build/admin/index.js:243
+msgid "Actively maintained, open-source plugins that suit the Windrose Suite. Page builders and classic-editing plugins are never recommended. Plugins not activated on the whole network are activated on each site that needs them."
+msgstr "Des extensions open source, activement maintenues, adaptées à la Windrose Suite. Les constructeurs de page et les extensions d’édition classique ne sont jamais recommandés. Les extensions qui ne sont pas activées sur tout le réseau sont activées sur chaque site qui en a besoin."
+
+#: build/admin/index.js:243
+msgid "wordpress.org is switched off (Updates tab), so plugins cannot be installed or looked up from here. Upload them from Plugins, Add Plugin, or switch wordpress.org on."
+msgstr "wordpress.org est désactivé (onglet Mises à jour) : les extensions ne peuvent donc pas être installées ni recherchées d’ici. Téléversez-les depuis Extensions, Ajouter une extension, ou activez wordpress.org."
+
+#: build/admin/index.js:243
+msgid "Restore the default list"
+msgstr "Rétablir la liste par défaut"
+
+#: build/admin/index.js:243
+msgid "Remove"
+msgstr "Retirer"
+
+#. translators: %s: comma-separated plugin names.
+#: build/admin/index.js:243
+msgid "Remove from the recommended list: %s? Installed plugins stay installed."
+msgstr "Retirer de la liste des extensions recommandées : %s ? Les extensions installées restent installées."
+
+#: build/admin/index.js:242
+msgid "Remove from the list"
+msgstr "Retirer de la liste"
+
+#. translators: %s: plugin name.
+#: build/admin/index.js:242
+msgid "Edit %s"
+msgstr "Modifier %s"
+
+#: build/admin/index.js:241
+msgid "Edit"
+msgstr "Modifier"
+
+#. translators: %s: plugin name.
+#: build/admin/index.js:241
+msgid "%s activated on the network."
+msgstr "%s activée sur le réseau."
+
+#: build/admin/index.js:240
+msgid "Network activate"
+msgstr "Activer sur le réseau"
+
+#. translators: %s: plugin name.
+#: build/admin/index.js:240
+msgid "%s installed."
+msgstr "%s installée."
+
+#: build/admin/index.js:239
+msgid "Install"
+msgstr "Installer"
+
+#: build/admin/index.js:239
+msgid "Version"
+msgstr "Version"
+
+#. translators: %d: number of sites.
+#: build/admin/index.js:239
+msgid "Active on %d site"
+msgid_plural "Active on %d sites"
+msgstr[0] "Active sur %d site"
+msgstr[1] "Active sur %d sites"
+
+#: build/admin/index.js:238
+msgid "Why"
+msgstr "Pourquoi"
+
+#: build/admin/index.js:238
+msgid "The Recommended plugins module is off (Overview tab)."
+msgstr "Le module Extensions recommandées est désactivé (onglet Vue d’ensemble)."
+
+#: build/admin/index.js:238
+msgid "Add to the list"
+msgstr "Ajouter à la liste"
+
+#. translators: %s: plugin name.
+#: build/admin/index.js:238
+msgid "%s added to the list."
+msgstr "%s ajoutée à la liste."
+
+#: build/admin/index.js:237
+msgid "wordpress.org page"
+msgstr "Page wordpress.org"
+
+#: build/admin/index.js:237
+msgid "Look up"
+msgstr "Rechercher"
+
+#: build/admin/index.js:237
+msgid "For example redirection, or https://wordpress.org/plugins/redirection/"
+msgstr "Par exemple redirection, ou https://wordpress.org/plugins/redirection/"
+
+#: build/admin/index.js:237
+msgid "Plugin slug or wordpress.org address"
+msgstr "Slug de l’extension ou adresse wordpress.org"
+
+#: build/admin/index.js:237 build/admin/index.js:243
+msgid "Add a plugin"
+msgstr "Ajouter une extension"
+
+#: build/admin/index.js:237
+msgid "Save"
+msgstr "Enregistrer"
+
+#: build/admin/index.js:237
+msgid "Off: activate it on each site that needs it, from that site’s Plugins screen."
+msgstr "Désactivé : activez-la sur chaque site qui en a besoin, depuis l’écran Extensions de ce site."
+
+#: build/admin/index.js:237
+msgid "Activate on the whole network"
+msgstr "Activer sur tout le réseau"
+
+#: build/admin/index.js:237
+msgid "Why it is recommended"
+msgstr "Pourquoi elle est recommandée"
+
+#: build/admin/index.js:237 build/admin/index.js:238
+msgid "Category"
+msgstr "Catégorie"
+
+#: build/admin/index.js:237
+msgid "Network active"
+msgstr "Activée sur le réseau"
+
+#: build/admin/index.js:237
+msgid "Active on some sites"
+msgstr "Active sur certains sites"
+
+#: build/admin/index.js:237
+msgid "Installed, not active"
+msgstr "Installée, inactive"
+
+#: build/admin/index.js:237
+msgid "Not installed"
+msgstr "Non installée"
+
+#: build/admin/index.js:237
+msgid "No Windrose plugin found."
+msgstr "Aucune extension Windrose trouvée."
+
+#: build/admin/index.js:237
+msgid "WordPress Updates"
+msgstr "Mises à jour de WordPress"
+
+#: build/admin/index.js:237
+msgid "Windrose plugins update from their GitHub releases, whether wordpress.org is on or off. A package is installed only if its checksum matches the one GitHub published."
+msgstr "Les extensions Windrose se mettent à jour depuis leurs versions publiées sur GitHub, que wordpress.org soit activé ou non. Une archive n’est installée que si sa somme de contrôle correspond à celle publiée par GitHub."
+
+#: build/admin/index.js:237
+msgid "Check now"
+msgstr "Vérifier maintenant"
+
+#: build/admin/index.js:237
+msgid "Checked on GitHub."
+msgstr "Vérifiées sur GitHub."
+
+#: build/admin/index.js:237
+msgid "Windrose plugins"
+msgstr "Extensions Windrose"
+
+#: build/admin/index.js:237
+msgid "Updates, translations and the plugin and theme directories come from wordpress.org. When off, this network sends nothing to wordpress.org: update checks get an empty answer and every other request is stopped."
+msgstr "Les mises à jour, les traductions et les répertoires d’extensions et de thèmes proviennent de wordpress.org. Lorsqu’il est désactivé, ce réseau n’envoie rien à wordpress.org : les vérifications de mise à jour reçoivent une réponse vide et toutes les autres requêtes sont arrêtées."
+
+#: build/admin/index.js:237
+msgid "Use wordpress.org"
+msgstr "Utiliser wordpress.org"
+
+#: build/admin/index.js:237
+msgid "Updates are manual: wordpress.org is switched off. WordPress, plugins, themes and translations from wordpress.org are not checked or updated; upload new versions by hand. Windrose plugins still update from GitHub."
+msgstr "Les mises à jour sont manuelles : wordpress.org est désactivé. WordPress, les extensions, les thèmes et les traductions de wordpress.org ne sont ni vérifiés ni mis à jour ; téléversez les nouvelles versions à la main. Les extensions Windrose se mettent toujours à jour depuis GitHub."
+
+#: build/admin/index.js:237
+msgid "The Updates module is off (Overview tab): wordpress.org stays on."
+msgstr "Le module Mises à jour est désactivé (onglet Vue d’ensemble) : wordpress.org reste activé."
+
+#: build/admin/index.js:237
+msgid "Checked"
+msgstr "Dernière vérification"
+
+#: build/admin/index.js:237
+msgid "State"
+msgstr "État"
+
+#: build/admin/index.js:237
+msgid "Latest release"
+msgstr "Dernière version publiée"
+
+#: build/admin/index.js:237
+msgid "Installed"
+msgstr "Installée"
+
+#: build/admin/index.js:237 build/admin/index.js:238
+msgid "Plugin"
+msgstr "Extension"
+
+#: build/admin/index.js:237
+msgid "Visitors’ pages make no request to other services. These switches cover what logged-in people and the server still send."
+msgstr "Les pages vues par les internautes n’envoient aucune requête à d’autres services. Ces interrupteurs couvrent ce que les personnes connectées et le serveur envoient encore."
+
+#: build/admin/index.js:237
+msgid "The Privacy module is off (Overview tab)."
+msgstr "Le module Confidentialité est désactivé (onglet Vue d’ensemble)."
+
+#: build/admin/index.js:237
+msgid "Requests to other services"
+msgstr "Requêtes vers d’autres services"
+
+#: build/admin/index.js:237
+msgid "On this tab, a switch turned on blocks what it names; turned off, WordPress does what it does without Windrose Helm. Only the request log switch, under Outgoing requests, records instead of blocking."
+msgstr "Dans cet onglet, un interrupteur activé bloque ce qu’il nomme ; désactivé, WordPress fait ce qu’il ferait sans Windrose Helm. Seul l’interrupteur du journal des requêtes, sous Requêtes sortantes, enregistre au lieu de bloquer."
+
+#: build/admin/index.js:237 build/admin/index.js:243
+msgid "Cancel"
+msgstr "Annuler"
+
+#: build/admin/index.js:237
+msgid "Every recorded request will be removed."
+msgstr "Toutes les requêtes enregistrées seront retirées."
+
+#: build/admin/index.js:237
+msgid "Clear the request log?"
+msgstr "Vider le journal des requêtes ?"
+
+#: build/admin/index.js:237
+msgid "No request recorded yet."
+msgstr "Aucune requête enregistrée pour l’instant."
+
+#: build/admin/index.js:237
+msgid "Search servers, paths and sources"
+msgstr "Rechercher dans les serveurs, les chemins et les sources"
+
+#: build/admin/index.js:237
+msgid "The last 200 requests this network made to other servers, newest first: server and path only. Requests stopped or answered by Windrose Helm are listed too."
+msgstr "Les 200 dernières requêtes que ce réseau a envoyées à d’autres serveurs, les plus récentes d’abord : serveur et chemin uniquement. Les requêtes arrêtées par Windrose Helm, ou auxquelles elle a répondu, figurent aussi dans la liste."
+
+#: build/admin/index.js:237
+msgid "The request log is switched off: older entries are shown, new requests are not recorded."
+msgstr "Le journal des requêtes est désactivé : les entrées plus anciennes restent affichées, les nouvelles requêtes ne sont pas enregistrées."
+
+#: build/admin/index.js:237
+msgid "Clear log"
+msgstr "Vider le journal"
+
+#: build/admin/index.js:237
+msgid "Refresh"
+msgstr "Actualiser"
+
+#: build/admin/index.js:237
+msgid "Outgoing requests"
+msgstr "Requêtes sortantes"
+
+#: build/admin/index.js:237
+msgid "Source"
+msgstr "Source"
+
+#: build/admin/index.js:237
+msgid "Site"
+msgstr "Site"
+
+#: build/admin/index.js:237
+msgid "Context"
+msgstr "Contexte"
+
+#: build/admin/index.js:237
+msgid "HTTP status"
+msgstr "État HTTP"
+
+#: build/admin/index.js:237
+msgid "Outcome"
+msgstr "Résultat"
+
+#: build/admin/index.js:237
+msgid "Time"
+msgstr "Date"
+
+#: build/admin/index.js:237
+msgid "Path"
+msgstr "Chemin"
+
+#: build/admin/index.js:237
+msgid "Server"
+msgstr "Serveur"
+
+#: build/admin/index.js:237
+msgid "No host is blocked."
+msgstr "Aucun hôte n’est bloqué."
+
+#: build/admin/index.js:237
+msgid "Block"
+msgstr "Bloquer"
+
+#: build/admin/index.js:237
+msgid "A host name such as llm.example.com, or an address copied from the request log."
+msgstr "Un nom d’hôte comme llm.example.com, ou une adresse copiée depuis le journal des requêtes."
+
+#: build/admin/index.js:237
+msgid "Host to block"
+msgstr "Hôte à bloquer"
+
+#: build/admin/index.js:237
+msgid "Only requests the server makes through WordPress are stopped, and logged as Blocked below. Files a page loads in the browser are not affected."
+msgstr "Seules les requêtes que le serveur effectue via WordPress sont arrêtées, et journalisées comme « Bloquée » ci-dessous. Les fichiers qu’une page charge dans le navigateur ne sont pas concernés."
+
+#: build/admin/index.js:237
+msgid "WordPress never contacts these servers: it answers their requests itself, with an error, as if they could not be reached. A host also covers its subdomains: example.com would also block api.example.com."
+msgstr "WordPress ne contacte jamais ces serveurs : il répond lui-même à leurs requêtes, par une erreur, comme s’ils étaient injoignables. Un hôte couvre aussi ses sous-domaines : example.com bloquerait aussi api.example.com."
+
+#: build/admin/index.js:237
+msgid "Blocked hosts"
+msgstr "Hôtes bloqués"
+
+#: build/admin/index.js:237
+msgid "Unblock"
+msgstr "Débloquer"
+
+#: build/admin/index.js:237
+msgid "Host"
+msgstr "Hôte"
+
+#: build/admin/index.js:237
+msgid "WP-CLI"
+msgstr "WP-CLI"
+
+#: build/admin/index.js:237
+msgid "AJAX"
+msgstr "AJAX"
+
+#: build/admin/index.js:237
+msgid "REST API"
+msgstr "API REST"
+
+#: build/admin/index.js:237
+msgid "Cron"
+msgstr "Cron"
+
+#: build/admin/index.js:237
+msgid "Page"
+msgstr "Page"
+
+#: build/admin/index.js:237
+msgid "Answered locally"
+msgstr "Réponse locale"
+
+#: build/admin/index.js:237
+msgid "Blocked"
+msgstr "Bloquée"
+
+#: build/admin/index.js:237
+msgid "Failed"
+msgstr "En échec"
+
+#: build/admin/index.js:237
+msgid "Sent"
+msgstr "Envoyée"
+
+#: build/admin/index.js:237
+msgid "On a network that already used classic themes or the Classic Editor, the first three start switched off; Site Health reports them on each site."
+msgstr "Sur un réseau qui utilisait déjà des thèmes classiques ou l’extension Classic Editor, les trois premiers sont désactivés au départ ; Santé du site les signale sur chaque site."
+
+#: build/admin/index.js:237
+msgid "The Defaults module is off (Overview tab)."
+msgstr "Le module Valeurs par défaut est désactivé (onglet Vue d’ensemble)."
+
+#: build/admin/index.js:237
+msgid "Block themes and the Site Editor"
+msgstr "Thèmes de blocs et éditeur de site"
+
+#: build/admin/index.js:237
+msgid "Modules"
+msgstr "Modules"
+
+#: build/admin/index.js:237
+msgid "Site Health (main site)"
+msgstr "Santé du site (site principal)"
+
+#. translators: %d: number of logged requests.
+#: build/admin/index.js:237
+msgid "Request log: %d requests recorded."
+msgstr "Journal des requêtes : %d requêtes enregistrées."
+
+#: build/admin/index.js:236
+msgid "Privacy module off."
+msgstr "Module Confidentialité désactivé."
+
+#. translators: 1: number of privacy switches on, 2: number of privacy
+#. switches.
+#: build/admin/index.js:236
+msgid "Privacy: %1$d of %2$d switches on."
+msgstr "Confidentialité : %1$d interrupteurs activés sur %2$d."
+
+#: build/admin/index.js:235
+msgid "wordpress.org is off: updates are manual."
+msgstr "wordpress.org est désactivé : les mises à jour sont manuelles."
+
+#: build/admin/index.js:235
+msgid "wordpress.org is on: updates and the plugin and theme directories work as usual."
+msgstr "wordpress.org est activé : les mises à jour et les répertoires d’extensions et de thèmes fonctionnent normalement."
+
+#: build/admin/index.js:235 build/admin/index.js:238
+msgid "Status"
+msgstr "État"
+
+#. translators: %d: Number of fields that need attention
+#: build/admin/index.js:235
+msgid "Save changes"
+msgstr "Enregistrer les modifications"
+
+#: includes/modules/class-updates.php:205
+msgid "Updates are manual: wordpress.org is switched off in Windrose Helm. WordPress, plugins, themes and translations from wordpress.org are not checked or updated; upload new versions by hand. Windrose plugins still update from GitHub."
+msgstr "Les mises à jour sont manuelles : wordpress.org est désactivé dans Windrose Helm. WordPress, les extensions, les thèmes et les traductions de wordpress.org ne sont ni vérifiés ni mis à jour ; téléversez les nouvelles versions à la main. Les extensions Windrose se mettent toujours à jour depuis GitHub."
+
+#: includes/modules/class-updates.php:178
+msgid "wordpress.org is switched off in Windrose Helm."
+msgstr "wordpress.org est désactivé dans Windrose Helm."
+
+#: includes/modules/class-recommended.php:234
+msgid "No plugin with this slug on wordpress.org."
+msgstr "Aucune extension avec ce slug sur wordpress.org."
+
+#: includes/modules/class-recommended.php:216
+msgid "A plugin slug has lowercase letters, digits and hyphens only, as in its wordpress.org address."
+msgstr "Le slug d’une extension ne contient que des lettres minuscules, des chiffres et des tirets, comme dans son adresse wordpress.org."
+
+#: includes/modules/class-recommended.php:114
+msgid "An entry is not valid: each plugin needs a wordpress.org slug (lowercase letters, digits and hyphens), and a slug can only appear once."
+msgstr "Une entrée n’est pas valide : chaque extension a besoin d’un slug wordpress.org (lettres minuscules, chiffres et tirets), et un slug ne peut apparaître qu’une seule fois."
+
+#. translators: %d: maximum number of plugins.
+#: includes/modules/class-recommended.php:110
+msgid "The list can hold %d plugins at most."
+msgstr "La liste peut contenir %d extensions au maximum."
+
+#: includes/modules/class-recommended.php:53
+msgid "Other"
+msgstr "Autre"
+
+#: includes/modules/class-recommended.php:50
+msgid "Activity log"
+msgstr "Journal d’activité"
+
+#: includes/modules/class-recommended.php:49
+msgid "Redirects"
+msgstr "Redirections"
+
+#: includes/modules/class-recommended.php:48
+msgid "Email"
+msgstr "E-mail"
+
+#: includes/modules/class-recommended.php:47
+msgid "Accessibility"
+msgstr "Accessibilité"
+
+#: includes/modules/class-recommended.php:46
+msgid "Network"
+msgstr "Réseau"
+
+#: includes/modules/class-recommended.php:45
+msgid "Multilingual"
+msgstr "Multilingue"
+
+#: includes/modules/class-privacy.php:251
+msgid "This request is switched off in Windrose Helm, Privacy."
+msgstr "Cette requête est désactivée dans Windrose Helm, Confidentialité."
+
+#: includes/modules/class-privacy.php:202
+msgid "Filtering users by username or searching them is only available to logged-in people."
+msgstr "Le filtrage des comptes par identifiant et leur recherche sont réservés aux personnes connectées."
+
+#: includes/modules/class-defaults.php:341
+msgid "Plugin not activated"
+msgstr "Extension non activée"
+
+#. translators: %s: plugin folder name (classic-editor).
+#: includes/modules/class-defaults.php:337
+msgid "This network is block-only: %s, a classic editing plugin, cannot be activated. In a bulk action, the plugins after it were not activated either. A network administrator can change this in Windrose Helm, Defaults."
+msgstr "Ce réseau est en mode blocs uniquement : %s, une extension d’édition classique, ne peut pas être activée. Dans une action groupée, les extensions suivantes n’ont pas été activées non plus. Une personne qui administre le réseau peut changer cela dans Windrose Helm, Valeurs par défaut."
+
+#. translators: %s: host name.
+#: includes/modules/class-blocked-hosts.php:239
+msgid "Requests to %s are blocked in Windrose Helm, Privacy."
+msgstr "Les requêtes vers %s sont bloquées dans Windrose Helm, Confidentialité."
+
+#. translators: %d: maximum number of hosts.
+#: includes/modules/class-blocked-hosts.php:110
+msgid "At most %d hosts can be blocked."
+msgstr "Vous pouvez bloquer %d hôtes au maximum."
+
+#. translators: 1: host name typed, 2: an address of this network.
+#: includes/modules/class-blocked-hosts.php:102
+msgid "Blocking %1$s would also block %2$s, an address of this network: WordPress calls its own address to run scheduled tasks and Site Health tests."
+msgstr "Bloquer %1$s bloquerait aussi %2$s, une adresse de ce réseau : WordPress appelle sa propre adresse pour exécuter les tâches planifiées et les tests de Santé du site."
+
+#. translators: %s: host name.
+#: includes/modules/class-blocked-hosts.php:95
+msgid "%s belongs to wordpress.org. To stop every request to wordpress.org, switch it off on the Updates tab: WordPress then also says that updates are manual."
+msgstr "%s appartient à wordpress.org. Pour arrêter toutes les requêtes vers wordpress.org, désactivez-le dans l’onglet Mises à jour : WordPress indique alors aussi que les mises à jour sont manuelles."
+
+#. translators: %s: what was typed.
+#: includes/modules/class-blocked-hosts.php:89
+msgid "“%s” is not a host name or IP address. Enter a host such as llm.example.com."
+msgstr "« %s » n’est pas un nom d’hôte ni une adresse IP. Saisissez un hôte comme llm.example.com."
+
+#: includes/modules/class-blocked-hosts.php:80
+msgid "Each blocked host must be text."
+msgstr "Chaque hôte bloqué doit être du texte."
+
+#: includes/class-setup.php:1033
+msgid "Windrose Anchors is not active."
+msgstr "Windrose Anchors n’est pas active."
+
+#: includes/class-setup.php:947 build/setup/index.js:1
+msgid "Languages"
+msgstr "Langues"
+
+#: includes/class-setup.php:943
+msgid "A site of this language group is not in this network."
+msgstr "Un site de ce groupe de langues ne fait pas partie de ce réseau."
+
+#: includes/class-setup.php:937
+msgid "Windrose Sabir is not active."
+msgstr "Windrose Sabir n’est pas active."
+
+#. translators: %s: site address.
+#: includes/class-setup.php:842
+msgid "A site already uses the address %s."
+msgstr "Un site utilise déjà l’adresse %s."
+
+#. translators: %s: site address part.
+#: includes/class-setup.php:836
+msgid "“%s” is reserved by WordPress; choose another address."
+msgstr "« %s » est réservé par WordPress ; choisissez une autre adresse."
+
+#: includes/class-setup.php:828
+msgid "Site addresses can only use lowercase letters (a-z), numbers and hyphens."
+msgstr "Les adresses de site ne peuvent contenir que des lettres minuscules (a-z), des chiffres et des tirets."
+
+#: includes/class-setup.php:775
+msgid "The language could not be downloaded from wordpress.org."
+msgstr "La langue n’a pas pu être téléchargée depuis wordpress.org."
+
+#: includes/class-setup.php:772
+msgid "Languages cannot be downloaded here: wordpress.org is switched off, or WordPress may not write files."
+msgstr "Les langues ne peuvent pas être téléchargées ici : wordpress.org est désactivé, ou WordPress ne peut pas écrire de fichiers."
+
+#. translators: %s: language name.
+#: includes/class-setup.php:753
+msgid "%s is not installed yet."
+msgstr "%s n’est pas encore installé."
+
+#: includes/class-setup.php:749
+msgid "This language is not available."
+msgstr "Cette langue n’est pas disponible."
+
+#. translators: %s: file name of the copy, next to wp-config.php.
+#: includes/class-setup.php:605
+msgid "WordPress could not finish writing wp-config.php, so the file may be broken. Replace it with its copy %s, next to it (by FTP or your host’s file manager)."
+msgstr "WordPress n’a pas pu terminer l’écriture de wp-config.php ; le fichier est peut-être endommagé. Remplacez-le par sa copie %s, située à côté (par FTP ou avec le gestionnaire de fichiers de votre hébergeur)."
+
+#: includes/class-setup.php:599
+msgid "WordPress could not save a copy of wp-config.php first, so it did not change the file."
+msgstr "WordPress n’a pas pu enregistrer d’abord une copie de wp-config.php ; il n’a donc pas modifié le fichier."
+
+#: includes/class-setup.php:594
+msgid "WordPress could not write wp-config.php."
+msgstr "WordPress n’a pas pu écrire wp-config.php."
+
+#: includes/class-setup.php:460
+msgid "Subdomains need a domain name; this network’s address is “localhost” or an IP address."
+msgstr "Les sous-domaines nécessitent un nom de domaine ; l’adresse de ce réseau est « localhost » ou une adresse IP."
+
+#: includes/class-setup.php:457
+msgid "The network already has more than one site: changing the address type now would change their addresses."
+msgstr "Le réseau compte déjà plus d’un site : changer maintenant le type d’adresse changerait leurs adresses."
+
+#: includes/class-setup.php:448 includes/class-setup.php:832
+msgid "The network could not be read."
+msgstr "Le réseau n’a pas pu être lu."
+
+#: includes/class-setup.php:378
+msgid "This network is set up: the Set up screen is closed."
+msgstr "Ce réseau est configuré : l’écran Configuration est fermé."
+
+#: includes/class-setup.php:375
+msgid "Sorry, you are not allowed to set up this network."
+msgstr "Désolé, vous n’avez pas l’autorisation de configurer ce réseau."
+
+#: includes/class-setup.php:125
+msgid "Set up"
+msgstr "Configuration"
+
+#: includes/class-setup.php:124 includes/class-setup.php:142
+#: includes/class-setup.php:201 build/setup/index.js:21
+msgid "Set up the network"
+msgstr "Configurer le réseau"
+
+#: includes/class-plugin.php:74
+msgid "If network administrators offer the Bunny Fonts collection in the Font Library, this website’s server downloads the fonts an administrator previews or installs from Bunny Fonts (fonts.bunny.net). Visitors’ browsers never contact Bunny Fonts: installed fonts are served from this website."
+msgstr "Si les personnes qui administrent le réseau proposent la collection Bunny Fonts dans la bibliothèque de polices, le serveur de ce site télécharge depuis Bunny Fonts (fonts.bunny.net) les polices qu’un administrateur ou une administratrice prévisualise ou installe. Les navigateurs des internautes ne contactent jamais Bunny Fonts : les polices installées sont servies depuis ce site."
+
+#: includes/class-plugin.php:73
+msgid "Network administrators can keep a log of the requests this website makes to other servers. The log holds the address of the server and the path only, never query strings, content or personal data, and keeps the last 200 requests."
+msgstr "Les personnes qui administrent le réseau peuvent tenir un journal des requêtes que ce site envoie à d’autres serveurs. Le journal ne contient que l’adresse du serveur et le chemin, jamais de chaînes de requête, de contenu ni de données personnelles, et conserve les 200 dernières requêtes."
+
+#: includes/class-plugin.php:72
+msgid "Windrose Helm collects nothing about visitors and sets no cookies. It reduces what this website sends to other services: for example, avatars can be shown from this website instead of Gravatar, and emoji images are not loaded from WordPress.org."
+msgstr "Windrose Helm ne collecte rien sur les internautes et ne dépose aucun cookie. Elle réduit ce que ce site envoie à d’autres services : par exemple, les avatars peuvent être affichés depuis ce site plutôt que depuis Gravatar, et les images d’émojis ne sont pas chargées depuis WordPress.org."
+
+#: includes/class-network-maker.php:652
+msgid "Log in again"
+msgstr "Se reconnecter"
+
+#: includes/class-network-maker.php:650
+msgid "WordPress asks everyone to log in again after this change. Then Windrose Helm’s Set up screen opens: languages, plugins, privacy."
+msgstr "WordPress demande à tout le monde de se reconnecter après ce changement. L’écran Configuration de Windrose Helm s’ouvre ensuite : langues, extensions, confidentialité."
+
+#. translators: %s: file names.
+#: includes/class-network-maker.php:640
+msgid "Copies of the files as they were before were saved next to them, as a backup: %s. Once everything works (the site, logging in, Network Admin), delete them: the copy of wp-config.php holds the database password."
+msgstr "Des copies des fichiers dans leur état précédent ont été enregistrées à côté d’eux, comme sauvegarde : %s. Une fois que tout fonctionne (le site, la connexion, l’Admin du réseau), supprimez-les : la copie de wp-config.php contient le mot de passe de la base de données."
+
+#: includes/class-network-maker.php:629
+msgid "WordPress could not write the network rules into .htaccess. Replace WordPress’s rules there with these (or give them to your host):"
+msgstr "WordPress n’a pas pu écrire les règles du réseau dans .htaccess. Remplacez-y les règles de WordPress par celles-ci (ou transmettez-les à votre hébergeur) :"
+
+#: includes/class-network-maker.php:628
+msgid "This server runs Nginx: add these rules to the site’s server configuration (or ask your host to). Until then, the other sites of the network cannot be reached."
+msgstr "Ce serveur utilise Nginx : ajoutez ces règles à la configuration serveur du site (ou demandez-le à votre hébergeur). D’ici là, les autres sites du réseau sont inaccessibles."
+
+#: includes/class-network-maker.php:619
+msgid "WordPress could not change wp-config.php. Add these lines to it, above the line “/* That’s all, stop editing! */”, then log in again:"
+msgstr "WordPress n’a pas pu modifier wp-config.php. Ajoutez-y ces lignes, au-dessus de la ligne qui commence par « /* That’s all » (« /* C’est tout » dans un fichier en français), puis reconnectez-vous :"
+
+#. translators: %s: file name of the copy of wp-config.php.
+#: includes/class-network-maker.php:608
+msgid "WordPress could not finish writing wp-config.php, so the file may be broken. First replace it with its copy %s (by FTP or your host’s file manager), then add the lines below."
+msgstr "WordPress n’a pas pu terminer l’écriture de wp-config.php ; le fichier est peut-être endommagé. Remplacez-le d’abord par sa copie %s (par FTP ou avec le gestionnaire de fichiers de votre hébergeur), puis ajoutez les lignes ci-dessous."
+
+#: includes/class-network-maker.php:599
+msgid "This site is now the main site of a network."
+msgstr "Ce site est désormais le site principal d’un réseau."
+
+#: includes/class-network-maker.php:583
+msgid "I have a backup of the files and the database of this site."
+msgstr "J’ai une sauvegarde des fichiers et de la base de données de ce site."
+
+#: includes/class-network-maker.php:582
+msgid "Backup"
+msgstr "Sauvegarde"
+
+#: includes/class-network-maker.php:578
+msgid "Network title"
+msgstr "Titre du réseau"
+
+#. translators: %s: permalink structure.
+#: includes/class-network-maker.php:574
+msgid "plain (?p=123)"
+msgstr "simple (?p=123)"
+
+#. translators: %s: permalink structure.
+#: includes/class-network-maker.php:574
+msgid "Now: %s. With subdomains, the current structure is kept as it is."
+msgstr "Actuellement : %s. Avec des sous-domaines, la structure actuelle est conservée telle quelle."
+
+#. translators: %s: permalink structure.
+#: includes/class-network-maker.php:573
+msgid "WordPress’s default for networks: %s"
+msgstr "Valeur par défaut de WordPress pour les réseaux : %s"
+
+#. translators: %s: permalink structure.
+#: includes/class-network-maker.php:572
+msgid "Keep the current structure"
+msgstr "Garder la structure actuelle"
+
+#. translators: %s: permalink structure.
+#: includes/class-network-maker.php:572
+msgid "Keep the current structure, with /blog in front: %s"
+msgstr "Garder la structure actuelle, précédée de /blog : %s"
+
+#: includes/class-network-maker.php:571
+msgid "With subdirectories, the main site’s post addresses start with /blog, so they can never clash with the address of a site. Old addresses are redirected to the new ones. Pages keep their addresses."
+msgstr "Avec des sous-répertoires, les adresses des articles du site principal commencent par /blog, pour ne jamais entrer en conflit avec l’adresse d’un site. Les anciennes adresses sont redirigées vers les nouvelles. Les pages gardent leur adresse."
+
+#: includes/class-network-maker.php:568 includes/class-network-maker.php:570
+msgid "Post addresses of this site"
+msgstr "Adresses des articles de ce site"
+
+#: includes/class-network-maker.php:563
+msgid "For subdomains: the wildcard DNS record exists."
+msgstr "Pour les sous-domaines : l’enregistrement DNS générique existe."
+
+#: includes/class-network-maker.php:558
+msgid "Subdomains are not possible here: the site is in a folder, or its address is localhost or an IP address."
+msgstr "Les sous-domaines sont impossibles ici : le site se trouve dans un dossier, ou son adresse est localhost ou une adresse IP."
+
+#: includes/class-network-maker.php:557
+msgid "Subdomains need a wildcard DNS record (*) pointing to this website and an HTTPS certificate covering the subdomains: set them up with your host first."
+msgstr "Les sous-domaines nécessitent un enregistrement DNS générique (*) pointant vers ce site et un certificat HTTPS couvrant les sous-domaines : configurez-les d’abord avec votre hébergeur."
+
+#. translators: %s: example address.
+#: includes/class-network-maker.php:552 build/setup/index.js:10
+msgid "Subdomains, for example %s"
+msgstr "Sous-domaines, par exemple %s"
+
+#. translators: %s: example address.
+#: includes/class-network-maker.php:551 build/setup/index.js:9
+msgid "Subdirectories, for example %s"
+msgstr "Sous-répertoires, par exemple %s"
+
+#: includes/class-network-maker.php:548 includes/class-network-maker.php:550
+msgid "Addresses of the sites"
+msgstr "Adresses des sites"
+
+#: includes/class-network-maker.php:543
+msgid "WordPress changes its configuration file (wp-config.php) and its rewrite rules (.htaccess). If it may not write them, the next screen shows the lines to add. After that, log in again: Windrose Helm’s Set up screen then offers languages, plugins and privacy."
+msgstr "WordPress modifie son fichier de configuration (wp-config.php) et ses règles de réécriture (.htaccess). S’il ne peut pas les écrire, l’écran suivant affiche les lignes à ajouter. Ensuite, reconnectez-vous : l’écran Configuration de Windrose Helm propose alors les langues, les extensions et la confidentialité."
+
+#: includes/class-network-maker.php:542
+msgid "A network holds several sites (for example one per language) that share WordPress, its plugins and themes, and the user accounts. This site becomes the network’s main site; its content stays as it is. You become the network’s administrator (super admin)."
+msgstr "Un réseau regroupe plusieurs sites (par exemple un par langue) qui partagent WordPress, ses extensions et ses thèmes, ainsi que les comptes. Ce site devient le site principal du réseau ; son contenu reste tel quel. Vous administrez alors le réseau (super-admin)."
+
+#: includes/class-network-maker.php:210
+msgid "Subdomains are not possible for this site’s address (a folder, localhost or an IP address)."
+msgstr "Les sous-domaines sont impossibles avec l’adresse de ce site (un dossier, localhost ou une adresse IP)."
+
+#: includes/class-network-maker.php:185
+msgid "Subdomains need a wildcard DNS record: confirm it exists, or choose subdirectories."
+msgstr "Les sous-domaines nécessitent un enregistrement DNS générique : confirmez qu’il existe, ou choisissez des sous-répertoires."
+
+#: includes/class-network-maker.php:178
+msgid "Confirm that you have a backup of the files and the database first."
+msgstr "Confirmez d’abord que vous disposez d’une sauvegarde des fichiers et de la base de données."
+
+#: includes/class-network-maker.php:175
+msgid "Sorry, you are not allowed to make this site a network."
+msgstr "Désolé, vous n’avez pas l’autorisation de transformer ce site en réseau."
+
+#. translators: %d: port number.
+#: includes/class-network-maker.php:141
+msgid "WordPress networks cannot use port %d in their address."
+msgstr "Les réseaux WordPress ne peuvent pas utiliser le port %d dans leur adresse."
+
+#: includes/class-network-maker.php:135
+msgid "The database already holds the tables of a WordPress network (an earlier, unfinished conversion?). WordPress’s Tools, Network Setup screen explains how to finish or remove it."
+msgstr "La base de données contient déjà les tables d’un réseau WordPress (une conversion antérieure inachevée ?). L’écran Outils, Création du réseau de WordPress explique comment la terminer ou la retirer."
+
+#: includes/class-network-maker.php:131
+msgid "This site is already part of a network."
+msgstr "Ce site fait déjà partie d’un réseau."
+
+#: includes/class-network-maker.php:103
+msgid "Windrose Helm works on a network of sites. It can turn this site into a network, without editing files by hand."
+msgstr "Windrose Helm fonctionne sur un réseau de sites. Elle peut transformer ce site en réseau, sans modifier de fichiers à la main."
+
+#: includes/class-network-maker.php:97
+msgid "Windrose Helm works on a network of sites only. It does nothing on this single site."
+msgstr "Windrose Helm fonctionne uniquement sur un réseau de sites. Elle ne fait rien sur ce site unique."
+
+#: includes/class-network-maker.php:73
+msgid "Make a network"
+msgstr "Créer un réseau"
+
+#: includes/class-network-maker.php:72 includes/class-network-maker.php:105
+#: includes/class-network-maker.php:519 includes/class-network-maker.php:586
+msgid "Make this site a network"
+msgstr "Transformer ce site en réseau"
+
+#: includes/class-health.php:261
+msgid "Windrose"
+msgstr "Windrose"
+
+#: includes/class-health.php:241
+msgid "Windrose plugins update from their GitHub releases, with a checksum check."
+msgstr "Les extensions Windrose se mettent à jour depuis leurs versions publiées sur GitHub, avec une vérification de la somme de contrôle."
+
+#: includes/class-health.php:241
+msgid "Windrose plugins are checked for updates"
+msgstr "Les mises à jour des extensions Windrose sont vérifiées"
+
+#: includes/class-health.php:239
+msgid "Windrose plugin updates are available"
+msgstr "Des mises à jour d’extensions Windrose sont disponibles"
+
+#: includes/class-health.php:236
+msgid "Some Windrose plugins cannot be checked for updates"
+msgstr "Les mises à jour de certaines extensions Windrose ne peuvent pas être vérifiées"
+
+#. translators: 1: plugin name, 2: explanation.
+#: includes/class-health.php:224
+msgid "%1$s: %2$s"
+msgstr "%1$s : %2$s"
+
+#. translators: 1: plugin name, 2: new version.
+#: includes/class-health.php:220
+msgid "%1$s %2$s is available."
+msgstr "%1$s %2$s est disponible."
+
+#: includes/class-health.php:204 includes/modules/class-recommended.php:52
+msgid "Performance"
+msgstr "Performances"
+
+#. translators: 1: minimum PHP version, 2: address of PHP's supported versions
+#. page.
+#: includes/class-health.php:199
+msgid "The online PHP check (Serve Happy) is switched off in Windrose Helm, Privacy, so this test only compares with the minimum of the Windrose Suite (PHP %1$s). Check that your PHP version still receives security fixes: %2$s"
+msgstr "La vérification de PHP en ligne (Serve Happy) est désactivée dans Windrose Helm, Confidentialité : ce test se contente donc de comparer avec le minimum de la Windrose Suite (PHP %1$s). Vérifiez que votre version de PHP reçoit encore des correctifs de sécurité : %2$s"
+
+#. translators: %s: PHP version.
+#: includes/class-health.php:196
+msgid "Your site is running PHP %s"
+msgstr "Votre site fonctionne sous PHP %s"
+
+#: includes/class-health.php:179 includes/class-health.php:236
+#: includes/class-health.php:239 includes/class-health.php:241
+#: includes/modules/class-recommended.php:51
+msgid "Security"
+msgstr "Sécurité"
+
+#: includes/class-health.php:177 includes/class-health.php:233
+#: includes/modules/class-updates.php:227
+msgid "Windrose Helm, Updates"
+msgstr "Windrose Helm, Mises à jour"
+
+#: includes/class-health.php:172
+msgid "Updates are manual: wordpress.org is switched off"
+msgstr "Les mises à jour sont manuelles : wordpress.org est désactivé"
+
+#. translators: %s: comma-separated page builder names.
+#: includes/class-health.php:158
+msgid "Active: %s. The Windrose Suite is built for blocks and the Site Editor; content made with a page builder may not move to other sites or languages cleanly."
+msgstr "Constructeurs de page actifs : %s. La Windrose Suite est conçue pour les blocs et l’éditeur de site ; un contenu créé avec un constructeur de page risque de ne pas passer proprement vers d’autres sites ou d’autres langues."
+
+#: includes/class-health.php:156
+msgid "A page builder is active"
+msgstr "Un constructeur de page est actif"
+
+#: includes/class-health.php:150
+msgid "Pages are built with blocks and patterns."
+msgstr "Les pages sont construites avec des blocs et des compositions."
+
+#: includes/class-health.php:150
+msgid "No page builder is active"
+msgstr "Aucun constructeur de page n’est actif"
+
+#. translators: %s: comma-separated plugin folder names.
+#: includes/class-health.php:137
+msgid "Active: %s. The Windrose Suite is built for the block editor; these plugins bring back the classic editor or widgets."
+msgstr "Extensions actives : %s. La Windrose Suite est conçue pour l’éditeur de blocs ; ces extensions rétablissent l’éditeur ou les widgets classiques."
+
+#: includes/class-health.php:135
+msgid "A classic editing plugin is active"
+msgstr "Une extension d’édition classique est active"
+
+#: includes/class-health.php:130
+msgid "The block editor is used for content and widgets."
+msgstr "L’éditeur de blocs est utilisé pour les contenus et les widgets."
+
+#: includes/class-health.php:130
+msgid "No classic editing plugin is active"
+msgstr "Aucune extension d’édition classique n’est active"
+
+#: includes/class-health.php:117
+msgid "The Windrose Suite is built for block themes and the Site Editor. Consider moving this site to a block theme."
+msgstr "La Windrose Suite est conçue pour les thèmes de blocs et l’éditeur de site. Envisagez de passer ce site à un thème de blocs."
+
+#. translators: %s: theme name.
+#: includes/class-health.php:116
+msgid "This site uses a classic theme (%s)"
+msgstr "Ce site utilise un thème classique (%s)"
+
+#: includes/class-health.php:109
+msgid "Block themes are edited in the Site Editor, as the Windrose Suite expects."
+msgstr "Les thèmes de blocs se modifient dans l’éditeur de site, comme l’attend la Windrose Suite."
+
+#. translators: %s: theme name.
+#: includes/class-health.php:108
+msgid "This site uses a block theme (%s)"
+msgstr "Ce site utilise un thème de blocs (%s)"
+
+#: includes/class-health.php:85
+msgid "Windrose updates"
+msgstr "Mises à jour Windrose"
+
+#: includes/class-health.php:79
+msgid "PHP Version"
+msgstr "Version de PHP"
+
+#: includes/class-health.php:73
+msgid "wordpress.org switch"
+msgstr "Interrupteur wordpress.org"
+
+#: includes/class-health.php:66
+msgid "Page builders"
+msgstr "Constructeurs de page"
+
+#: includes/class-health.php:62
+msgid "Classic editing plugins"
+msgstr "Extensions d’édition classique"
+
+#: includes/class-health.php:58
+msgid "Block theme"
+msgstr "Thème de blocs"
+
+#: includes/class-bunny-fonts.php:276
+msgid "The font could not be downloaded from Bunny Fonts."
+msgstr "La police n’a pas pu être téléchargée depuis Bunny Fonts."
+
+#: includes/class-bunny-fonts.php:263
+msgid "This font file is not part of the Bunny Fonts collection."
+msgstr "Ce fichier de police ne fait pas partie de la collection Bunny Fonts."
+
+#: includes/class-bunny-fonts.php:247
+msgid "Sorry, you are not allowed to install fonts on this site."
+msgstr "Désolé, vous n’avez pas l’autorisation d’installer des polices sur ce site."
+
+#: includes/class-bunny-fonts.php:241
+msgid "Log in to install fonts."
+msgstr "Connectez-vous pour installer des polices."
+
+#: includes/class-bunny-fonts.php:136
+msgctxt "font category"
+msgid "Monospace"
+msgstr "Monospace"
+
+#: includes/class-bunny-fonts.php:132
+msgctxt "font category"
+msgid "Handwriting"
+msgstr "Manuscrite"
+
+#: includes/class-bunny-fonts.php:128
+msgctxt "font category"
+msgid "Serif"
+msgstr "Avec empattement"
+
+#: includes/class-bunny-fonts.php:124
+msgctxt "font category"
+msgid "Display"
+msgstr "Affichage"
+
+#: includes/class-bunny-fonts.php:120
+msgctxt "font category"
+msgid "Sans Serif"
+msgstr "Sans empattement"
+
+#: includes/class-bunny-fonts.php:116
+msgid "Install from Bunny Fonts. This website’s server downloads the fonts; they are copied to and served from your site."
+msgstr "Installer depuis Bunny Fonts. Le serveur de ce site télécharge les polices ; elles sont copiées sur votre site et servies depuis celui-ci."
+
+#: includes/class-bunny-fonts.php:115
+msgctxt "font collection name"
+msgid "Bunny Fonts"
+msgstr "Bunny Fonts"
+
+#: includes/class-admin.php:162
+msgid "GitHub could not be reached."
+msgstr "GitHub n’a pas pu être joint."
+
+#. translators: %d: HTTP status code, 0 when GitHub could not be reached.
+#: includes/class-admin.php:162
+msgid "GitHub answered with an error (%d)."
+msgstr "GitHub a répondu par une erreur (%d)."
+
+#: includes/class-admin.php:160
+msgid "Not checked: this plugin folder is a git working copy."
+msgstr "Non vérifiée : le dossier de cette extension est une copie de travail git."
+
+#: includes/class-admin.php:159
+msgid "The latest release has no valid package (a zip named after the plugin, with a checksum)."
+msgstr "La dernière version publiée n’a pas d’archive valide (un zip portant le nom de l’extension, avec une somme de contrôle)."
+
+#: includes/class-admin.php:158
+msgid "No release found on GitHub."
+msgstr "Aucune version publiée trouvée sur GitHub."
+
+#: includes/class-admin.php:157
+msgid "Update available"
+msgstr "Mise à jour disponible"
+
+#: includes/class-admin.php:156
+msgid "Up to date"
+msgstr "À jour"
+
+#: includes/class-admin.php:132
+msgid "Keeps the last 200 requests this network makes to other servers: server and path only."
+msgstr "Conserve les 200 dernières requêtes que ce réseau envoie à d’autres serveurs : serveur et chemin uniquement."
+
+#: includes/class-admin.php:132
+msgid "Log outgoing requests"
+msgstr "Journaliser les requêtes sortantes"
+
+#: includes/class-admin.php:129
+msgid "Visitors who are not logged in no longer see usernames in the REST API list of authors, and cannot look users up by username or search them. Logged-in people are not affected. Display names are still public: give each author a display name that is not their username."
+msgstr "Les internautes non connectés ne voient plus les identifiants dans la liste des auteurs et autrices de l’API REST, et ne peuvent plus chercher un compte par son identifiant ni lancer une recherche de comptes. Les personnes connectées ne sont pas concernées. Les noms affichés restent publics : donnez à chaque auteur ou autrice un nom affiché différent de son identifiant."
+
+#: includes/class-admin.php:129
+msgid "Block usernames in the REST API for visitors"
+msgstr "Bloquer les identifiants dans l’API REST pour les internautes"
+
+#: includes/class-admin.php:128
+msgid "The guides load their pictures from s.w.org. Blocked, they stay closed unless someone opens them from the editor menu."
+msgstr "Les guides chargent leurs images depuis s.w.org. Avec ce blocage, ils restent fermés, sauf si quelqu’un les ouvre depuis le menu de l’éditeur."
+
+#: includes/class-admin.php:128
+msgid "Block the editor Welcome Guides"
+msgstr "Bloquer les guides de bienvenue de l’éditeur"
+
+#: includes/class-admin.php:127
+msgid "The login screen does not offer a language choice."
+msgstr "L’écran de connexion ne propose pas de choix de langue."
+
+#: includes/class-admin.php:127
+msgid "Block the language menu on the login screen"
+msgstr "Bloquer le menu des langues sur l’écran de connexion"
+
+#: includes/class-admin.php:126
+msgid "The Font Library does not offer Bunny Fonts. Turned off, Install Fonts offers them: this network’s server downloads the fonts someone previews or installs from fonts.bunny.net (browsers never contact Bunny Fonts), and installed fonts are served from the site."
+msgstr "La bibliothèque de polices ne propose pas Bunny Fonts. Si cet interrupteur est désactivé, l’onglet Installer des polices les propose : le serveur de ce réseau télécharge depuis fonts.bunny.net les polices que quelqu’un prévisualise ou installe (les navigateurs ne contactent jamais Bunny Fonts), et les polices installées sont servies depuis le site."
+
+#: includes/class-admin.php:126
+msgid "Block the Bunny Fonts collection"
+msgstr "Bloquer la collection Bunny Fonts"
+
+#: includes/class-admin.php:125
+msgid "The Font Library does not offer Google Fonts; fonts can still be uploaded."
+msgstr "La bibliothèque de polices ne propose pas Google Fonts ; il reste possible de téléverser des polices."
+
+#: includes/class-admin.php:125
+msgid "Block the Google Fonts collection"
+msgstr "Bloquer la collection Google Fonts"
+
+#: includes/class-admin.php:124
+msgid "Searching the inserter does not send the search term to wordpress.org."
+msgstr "Une recherche dans l’outil d’insertion n’envoie pas le terme recherché à wordpress.org."
+
+#: includes/class-admin.php:124
+msgid "Block the Block Directory search"
+msgstr "Bloquer la recherche dans le répertoire de blocs"
+
+#: includes/class-admin.php:123
+msgid "The editor only offers patterns from the theme and plugins installed here."
+msgstr "L’éditeur ne propose que les compositions du thème et des extensions installés ici."
+
+#: includes/class-admin.php:123
+msgid "Block patterns from the Pattern Directory"
+msgstr "Bloquer les compositions du répertoire des compositions"
+
+#: includes/class-admin.php:122
+msgid "Openverse is not offered as a media source in the block inserter."
+msgstr "Openverse n’est pas proposé comme source de médias dans l’outil d’insertion de blocs."
+
+#: includes/class-admin.php:122
+msgid "Block Openverse in the editor"
+msgstr "Bloquer Openverse dans l’éditeur"
+
+#: includes/class-admin.php:121
+msgid "Blocked, everyone gets the same local avatar and no email hash is sent to Gravatar. Turn this switch off to show the profile pictures people have on Gravatar."
+msgstr "Avec ce blocage, tout le monde reçoit le même avatar local et aucune empreinte d’adresse e-mail n’est envoyée à Gravatar. Désactivez cet interrupteur pour afficher les photos de profil que les personnes ont sur Gravatar."
+
+#: includes/class-admin.php:121
+msgid "Block Gravatar"
+msgstr "Bloquer Gravatar"
+
+#: includes/class-admin.php:120
+msgid "The emoji script and its images from s.w.org are not loaded; emoji are shown by the browser."
+msgstr "Le script des émojis et ses images de s.w.org ne sont pas chargés ; les émojis sont affichés par le navigateur."
+
+#: includes/class-admin.php:120
+msgid "Block emoji images from s.w.org"
+msgstr "Bloquer les images d’émojis de s.w.org"
+
+#: includes/class-admin.php:119
+msgid "The dashboard sends your browser’s identity (Browse Happy) and the PHP version (Serve Happy) to wordpress.org. Blocked, Site Health checks PHP against the Windrose minimum instead."
+msgstr "Le tableau de bord envoie l’identité de votre navigateur (Browse Happy) et la version de PHP (Serve Happy) à wordpress.org. Avec ce blocage, Santé du site compare plutôt PHP au minimum de Windrose."
+
+#: includes/class-admin.php:119
+msgid "Block the browser and PHP checks"
+msgstr "Bloquer les vérifications du navigateur et de PHP"
+
+#: includes/class-admin.php:118
+msgid "The dashboard widget sends your approximate location and time zone to wordpress.org and loads news feeds."
+msgstr "Ce widget du tableau de bord envoie votre position approximative et votre fuseau horaire à wordpress.org, et charge des flux d’actualités."
+
+#: includes/class-admin.php:118
+msgid "Block Events and News on the dashboard"
+msgstr "Bloquer Évènements et nouveautés sur le tableau de bord"
+
+#: includes/class-admin.php:117
+msgid "WordPress tells every server it contacts the address of this network. Blocked, it only says “WordPress” and its version. If a service stops working because it identified sites by their address, turn this switch off."
+msgstr "WordPress communique l’adresse de ce réseau à chaque serveur qu’il contacte. Avec ce blocage, il indique seulement « WordPress » et sa version. Si un service cesse de fonctionner parce qu’il identifiait les sites par leur adresse, désactivez cet interrupteur."
+
+#: includes/class-admin.php:117
+msgid "Block the site address in requests to other servers"
+msgstr "Bloquer l’adresse du site dans les requêtes vers d’autres serveurs"
+
+#: includes/class-admin.php:116
+msgid "Version checks send only the WordPress and PHP versions and the language, not the number of sites and users, the PHP extensions or the server. Requests to wordpress.org do not include this network’s address."
+msgstr "Les vérifications de version n’envoient que les versions de WordPress et de PHP et la langue, pas le nombre de sites et de comptes, les extensions PHP ni le serveur. Les requêtes vers wordpress.org ne contiennent pas l’adresse de ce réseau."
+
+#: includes/class-admin.php:116
+msgid "Block extra data in update checks"
+msgstr "Bloquer les données supplémentaires dans les vérifications de mise à jour"
+
+#: includes/class-admin.php:112
+msgid "Existing classic content still displays and can be edited or converted to blocks."
+msgstr "Le contenu classique existant reste affiché et peut être modifié ou converti en blocs."
+
+#: includes/class-admin.php:112
+msgid "No Classic block in the inserter"
+msgstr "Pas de bloc Classique dans l’outil d’insertion"
+
+#: includes/class-admin.php:111
+msgid "Classic Editor, Classic Widgets and Disable Gutenberg are hidden from the plugin installer and cannot be activated."
+msgstr "Classic Editor, Classic Widgets et Disable Gutenberg sont masquées dans l’outil d’installation d’extensions et ne peuvent pas être activées."
+
+#: includes/class-admin.php:111
+msgid "No classic editing plugins"
+msgstr "Pas d’extensions d’édition classique"
+
+#: includes/class-admin.php:110
+msgid "For block themes, the Customizer and Widgets screens are removed; visits go to the Site Editor."
+msgstr "Avec un thème de blocs, les écrans Outil de personnalisation et Widgets sont retirés ; les visites de ces écrans mènent à l’éditeur de site."
+
+#: includes/class-admin.php:110
+msgid "No Customizer or Widgets screens"
+msgstr "Pas d’écrans Outil de personnalisation ni Widgets"
+
+#: includes/class-admin.php:109
+msgid "Classic themes are hidden from the Themes screens and the theme installer, and cannot be activated."
+msgstr "Les thèmes classiques sont masqués dans les écrans Thèmes et dans l’outil d’installation de thèmes, et ne peuvent pas être activés."
+
+#: includes/class-admin.php:109
+msgid "Block themes only"
+msgstr "Thèmes de blocs uniquement"
+
+#: includes/class-admin.php:106
+msgid "A short list of plugins that suit the Windrose Suite."
+msgstr "Une courte liste d’extensions adaptées à la Windrose Suite."
+
+#: includes/class-admin.php:106 build/admin/index.js:238
+#: build/admin/index.js:243 build/setup/index.js:14
+msgid "Recommended plugins"
+msgstr "Extensions recommandées"
+
+#: includes/class-admin.php:105
+msgid "The wordpress.org switch."
+msgstr "L’interrupteur wordpress.org."
+
+#: includes/class-admin.php:105 build/admin/index.js:243
+msgid "Updates"
+msgstr "Mises à jour"
+
+#: includes/class-admin.php:104
+msgid "Blocks requests to other services, and keeps a log of what is still sent."
+msgstr "Bloque les requêtes vers d’autres services et tient un journal de ce qui est encore envoyé."
+
+#: includes/class-admin.php:104 build/admin/index.js:243 build/setup/index.js:1
+msgid "Privacy"
+msgstr "Confidentialité"
+
+#: includes/class-admin.php:103
+msgid "Block themes and the Site Editor only."
+msgstr "Thèmes de blocs et éditeur de site uniquement."
+
+#: includes/class-admin.php:103 build/admin/index.js:243
+msgid "Defaults"
+msgstr "Valeurs par défaut"
+
+#: includes/class-admin.php:65 includes/class-setup.php:144
+msgid "This screen needs JavaScript."
+msgstr "Cet écran nécessite JavaScript."
+
+#: includes/class-admin.php:64 includes/class-setup.php:143
+msgid "Loading…"
+msgstr "Chargement…"
+
+#: data/recommended.php:65
+msgid "Keeps an activity log: who changed what and when (logins, content, settings, plugins), across the network."
+msgstr "Tient un journal d’activité : qui a modifié quoi et quand (connexions, contenus, réglages, extensions), sur tout le réseau."
+
+#: data/recommended.php:58
+msgid "Manages redirects and shows which missing pages (404) visitors ask for, site by site."
+msgstr "Gère les redirections et montre quelles pages manquantes (404) les internautes demandent, site par site."
+
+#: data/recommended.php:51
+msgid "Sends the network’s emails through a real mail service (SMTP or an email provider), so they arrive, with a log of what was sent."
+msgstr "Envoie les e-mails du réseau par un vrai service d’envoi (SMTP ou fournisseur d’e-mail), pour qu’ils arrivent, avec un journal de ce qui a été envoyé."
+
+#: data/recommended.php:44
+msgid "Warns visitors, including screen reader users, when a link opens in a new window, as WCAG asks."
+msgstr "Avertit les internautes, y compris les personnes qui utilisent un lecteur d’écran, lorsqu’un lien s’ouvre dans une nouvelle fenêtre, comme le demandent les WCAG."
+
+#: data/recommended.php:37
+msgid "Checks posts and pages for accessibility problems (WCAG) while you edit, with explanations to fix them."
+msgstr "Vérifie l’accessibilité des publications et des pages (WCAG) pendant que vous les modifiez, avec des explications pour corriger les problèmes."
+
+#: data/recommended.php:30
+msgid "Practical improvements for multisite networks, by the author of Multisite Language Switcher."
+msgstr "Des améliorations pratiques pour les réseaux multisites, par l’auteur de Multisite Language Switcher."
+
+#: data/recommended.php:23
+msgid "Links the language versions of your content across sites (one site per language) and adds a language switcher and hreflang links. Needed by Windrose Sabir."
+msgstr "Relie les versions linguistiques de vos contenus d’un site à l’autre (un site par langue) et ajoute un sélecteur de langue et des liens hreflang. Nécessaire pour Windrose Sabir."
+
+#: common/includes/class-updater.php:726
+msgid "Windrose no longer uses a GitHub token: update Windrose Helm."
+msgstr "Windrose n’utilise plus de jeton GitHub : mettez à jour Windrose Helm."
+
+#: common/includes/class-updater.php:597
+msgid "The update package does not have the expected folder. Update stopped."
+msgstr "Le paquet de mise à jour ne contient pas le dossier attendu. Mise à jour interrompue."
+
+#: common/includes/class-updater.php:594
+msgid "The update package does not match its published checksum. Update stopped."
+msgstr "Le paquet de mise à jour ne correspond pas à sa somme de contrôle publiée. Mise à jour interrompue."
+
+#: common/includes/class-updater.php:539
+msgid "The downloaded file does not match its published checksum. Download stopped."
+msgstr "Le fichier téléchargé ne correspond pas à sa somme de contrôle publiée. Téléchargement interrompu."
+
+#: common/includes/class-updater.php:531
+msgid "The file on GitHub is larger than expected. Download stopped."
+msgstr "Le fichier sur GitHub est plus volumineux que prévu. Téléchargement interrompu."
+
+#: common/includes/class-updater.php:528
+msgid "GitHub has no release with this file."
+msgstr "GitHub n’a aucune version publiée contenant ce fichier."
+
+#: common/includes/class-updater.php:507
+msgid "The file could not be downloaded from GitHub."
+msgstr "Le fichier n’a pas pu être téléchargé depuis GitHub."
+
+#: common/includes/class-updater.php:505
+msgid "This file name or release is not valid."
+msgstr "Ce nom de fichier ou cette version publiée n’est pas valide."
+
+#: common/includes/class-updater.php:423
+msgid "The update package could not be downloaded from GitHub."
+msgstr "Le paquet de mise à jour n’a pas pu être téléchargé depuis GitHub."
+
+#: common/includes/class-updater.php:338
+msgid "This update package is not the latest release of the plugin. Check for updates again."
+msgstr "Ce paquet de mise à jour n’est pas la dernière version publiée de l’extension. Vérifiez à nouveau les mises à jour."
+
+#: common/includes/class-updater.php:330
+msgid "This update package belongs to another plugin. Update stopped."
+msgstr "Ce paquet de mise à jour appartient à une autre extension. Mise à jour interrompue."
+
+#. Author URI of the plugin
+#: windrose-helm.php:10
+msgid "https://patriciabt.com"
+msgstr "https://patriciabt.com"
+
+#. Author of the plugin
+#: windrose-helm.php:9
+msgid "Patricia BT"
+msgstr "Patricia BT"
+
+#. Description of the plugin
+#: windrose-helm.php:5
+msgid "The base of the Windrose Suite: block-only defaults, privacy switches, blocked hosts and a log of outgoing requests, Bunny Fonts in the Font Library, a wordpress.org switch, updates for Windrose plugins, recommended plugins and health checks."
+msgstr "La base de la Windrose Suite : valeurs par défaut tout en blocs, interrupteurs de confidentialité, hôtes bloqués et journal des requêtes sortantes, Bunny Fonts dans la bibliothèque de polices, interrupteur wordpress.org, mises à jour des extensions Windrose, extensions recommandées et tests de santé du site."
+
+#. Plugin URI of the plugin
+#: windrose-helm.php:4
+msgid "https://www.webpresencecare.com/plugins"
+msgstr "https://www.webpresencecare.com/plugins"
+
+#. Plugin Name of the plugin
+#: windrose-helm.php:3 includes/class-admin.php:46 includes/class-admin.php:47
+#: includes/class-admin.php:63 includes/class-plugin.php:75
+#: includes/class-setup.php:121
+msgid "Windrose Helm"
+msgstr "Windrose Helm"
