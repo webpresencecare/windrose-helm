@@ -538,6 +538,20 @@ final class Network_Maker {
 		$kept         = self::structure( $old, false, 'keep' );
 		$domain       = (string) get_clean_basedomain();
 		$path         = (string) wp_parse_url( trailingslashit( (string) get_option( 'home' ) ), PHP_URL_PATH );
+		// One text and one translators comment per call: a comment shared by two texts would describe only one of them.
+		if ( null !== $kept && '' !== $kept ) {
+			/* translators: %s: permalink structure. */
+			$keep_label = sprintf( __( 'Keep the current structure, with /blog in front: %s', 'windrose-helm' ), $kept );
+		} else {
+			/* translators: Choice for the post addresses of the main site, when there is no structure to show. */
+			$keep_label = __( 'Keep the current structure', 'windrose-helm' );
+		}
+		if ( '' === $old ) {
+			/* translators: The permalink structure of a site without pretty permalinks; shown after "Now:". */
+			$old_label = __( 'plain (?p=123)', 'windrose-helm' );
+		} else {
+			$old_label = $old;
+		}
 		?>
 		<p><?php esc_html_e( 'A network holds several sites (for example one per language) that share WordPress, its plugins and themes, and the user accounts. This site becomes the network’s main site; its content stays as it is. You become the network’s administrator (super admin).', 'windrose-helm' ); ?></p>
 		<p><?php esc_html_e( 'WordPress changes its configuration file (wp-config.php) and its rewrite rules (.htaccess). If it may not write them, the next screen shows the lines to add. After that, log in again: Windrose Helm’s Set up screen then offers languages, plugins and privacy.', 'windrose-helm' ); ?></p>
@@ -569,9 +583,9 @@ final class Network_Maker {
 					<td><fieldset>
 						<legend class="screen-reader-text"><?php esc_html_e( 'Post addresses of this site', 'windrose-helm' ); ?></legend>
 						<p><?php esc_html_e( 'With subdirectories, the main site’s post addresses start with /blog, so they can never clash with the address of a site. Old addresses are redirected to the new ones. Pages keep their addresses.', 'windrose-helm' ); ?></p>
-						<label><input type="radio" name="addresses" value="keep" checked> <?php echo esc_html( null !== $kept && '' !== $kept ? sprintf( /* translators: %s: permalink structure. */ __( 'Keep the current structure, with /blog in front: %s', 'windrose-helm' ), $kept ) : __( 'Keep the current structure', 'windrose-helm' ) ); ?></label><br>
+						<label><input type="radio" name="addresses" value="keep" checked> <?php echo esc_html( $keep_label ); ?></label><br>
 						<label><input type="radio" name="addresses" value="default"> <?php echo esc_html( sprintf( /* translators: %s: permalink structure. */ __( 'WordPress’s default for networks: %s', 'windrose-helm' ), '/blog/%year%/%monthnum%/%day%/%postname%/' ) ); ?></label>
-						<p class="description"><?php echo esc_html( sprintf( /* translators: %s: permalink structure. */ __( 'Now: %s. With subdomains, the current structure is kept as it is.', 'windrose-helm' ), '' === $old ? __( 'plain (?p=123)', 'windrose-helm' ) : $old ) ); ?></p>
+						<p class="description"><?php echo esc_html( sprintf( /* translators: %s: permalink structure. */ __( 'Now: %s. With subdomains, the current structure is kept as it is.', 'windrose-helm' ), $old_label ) ); ?></p>
 					</fieldset></td>
 				</tr>
 				<tr>

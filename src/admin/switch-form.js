@@ -59,7 +59,10 @@ export default function SwitchForm( {
 						setSaving( false );
 					} }
 				>
-					{ __( 'Save changes', 'windrose-helm' ) }
+					{
+						/* translators: Button that saves the switches of a settings screen. */
+						__( 'Save changes', 'windrose-helm' )
+					}
 				</Button>
 			</div>
 		</div>
