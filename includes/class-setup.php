@@ -230,7 +230,7 @@ final class Setup {
 	 */
 	public static function register_routes(): void {
 		$can       = static fn() => self::can_set_up();
-		$namespace = Rest::NAMESPACE;
+		$namespace = Rest::REST_NAMESPACE;
 		$ids       = array(
 			'type'  => 'array',
 			'items' => array( 'type' => 'integer' ),

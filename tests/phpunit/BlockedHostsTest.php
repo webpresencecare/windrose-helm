@@ -187,13 +187,13 @@ class BlockedHostsTest extends WP_UnitTestCase {
 		wp_set_current_user( self::factory()->user->create( array( 'role' => 'administrator' ) ) );
 		grant_super_admin( get_current_user_id() );
 
-		$request = new WP_REST_Request( 'POST', '/' . Rest::NAMESPACE . '/settings' );
+		$request = new WP_REST_Request( 'POST', '/' . Rest::REST_NAMESPACE . '/settings' );
 		$request->set_body_params( array( 'blocked_hosts' => array( 'https://llm.service.example/api', 'tracker.example.net' ) ) );
 		$response = rest_do_request( $request );
 		$this->assertSame( 200, $response->get_status() );
 		$this->assertSame( array( 'llm.service.example', 'tracker.example.net' ), $response->get_data()['blocked_hosts'] );
 
-		$request = new WP_REST_Request( 'POST', '/' . Rest::NAMESPACE . '/settings' );
+		$request = new WP_REST_Request( 'POST', '/' . Rest::REST_NAMESPACE . '/settings' );
 		$request->set_body_params(
 			array(
 				'privacy'       => array( 'emoji' => false ),
@@ -207,14 +207,14 @@ class BlockedHostsTest extends WP_UnitTestCase {
 		$this->assertSame( array( 'llm.service.example', 'tracker.example.net' ), Blocked_Hosts::hosts() );
 
 		// An empty list removes the option.
-		$request = new WP_REST_Request( 'POST', '/' . Rest::NAMESPACE . '/settings' );
+		$request = new WP_REST_Request( 'POST', '/' . Rest::REST_NAMESPACE . '/settings' );
 		$request->set_body_params( array( 'blocked_hosts' => array() ) );
 		$this->assertSame( array(), rest_do_request( $request )->get_data()['blocked_hosts'] );
 		$this->assertFalse( get_site_option( Blocked_Hosts::OPTION, false ) );
 
 		// Site administrators may not change it.
 		wp_set_current_user( self::factory()->user->create( array( 'role' => 'administrator' ) ) );
-		$request = new WP_REST_Request( 'POST', '/' . Rest::NAMESPACE . '/settings' );
+		$request = new WP_REST_Request( 'POST', '/' . Rest::REST_NAMESPACE . '/settings' );
 		$request->set_body_params( array( 'blocked_hosts' => array( 'tracker.example.net' ) ) );
 		$this->assertSame( 403, rest_do_request( $request )->get_status() );
 	}

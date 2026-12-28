@@ -37,7 +37,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  */
 final class Rest {
 
-	public const NAMESPACE = 'windrose-helm/v1';
+	public const REST_NAMESPACE = 'windrose-helm/v1';
 
 	/**
 	 * Hooks the routes.
@@ -62,7 +62,7 @@ final class Rest {
 		);
 
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/settings',
 			array(
 				array(
@@ -92,7 +92,7 @@ final class Rest {
 			)
 		);
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/request-log',
 			array(
 				array(
@@ -108,7 +108,7 @@ final class Rest {
 			)
 		);
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/updates',
 			array(
 				'methods'             => WP_REST_Server::READABLE,
@@ -117,7 +117,7 @@ final class Rest {
 			)
 		);
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/updates/check',
 			array(
 				'methods'             => WP_REST_Server::CREATABLE,
@@ -128,7 +128,7 @@ final class Rest {
 		// The Recommended plugins routes answer only while that module is on.
 		$plugins = static fn(): bool => is_multisite() && current_user_can( 'manage_network_plugins' ) && Settings::module_on( 'recommended' );
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/recommended',
 			array(
 				array(
@@ -169,7 +169,7 @@ final class Rest {
 			)
 		);
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			'/recommended/lookup',
 			array(
 				'methods'             => WP_REST_Server::CREATABLE,

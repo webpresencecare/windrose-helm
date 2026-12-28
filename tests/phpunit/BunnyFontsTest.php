@@ -115,7 +115,7 @@ class BunnyFontsTest extends WP_UnitTestCase {
 		$response = rest_do_request( '/wp/v2/font-collections/' . Bunny_Fonts::SLUG );
 		$this->assertSame( 200, $response->get_status() );
 		$regular = $this->face( $this->family( $response->get_data(), 'cairo' ), '400', 'normal' );
-		$prefix  = rest_url( Rest::NAMESPACE . Bunny_Fonts::ROUTE . '/' . wp_create_nonce( Bunny_Fonts::NONCE ) . '/cairo/' );
+		$prefix  = rest_url( Rest::REST_NAMESPACE . Bunny_Fonts::ROUTE . '/' . wp_create_nonce( Bunny_Fonts::NONCE ) . '/cairo/' );
 		foreach ( $regular['src'] as $src ) {
 			$this->assertStringStartsWith( $prefix, $src );
 			$this->assertMatchesRegularExpression( '#/cairo-[a-z-]+-400-normal\.woff2$#', $src, 'The address ends in the file name.' );
@@ -200,7 +200,7 @@ class BunnyFontsTest extends WP_UnitTestCase {
 		$this->offer();
 		$this->assertSame( PHP_INT_MAX, has_filter( 'rest_pre_serve_request', array( Bunny_Fonts::class, 'serve_file' ) ), 'After WordPress\'s own headers (CORS).' );
 		$server                  = new Windrose_Helm_Recording_Server();
-		$request                 = new WP_REST_Request( 'GET', '/' . Rest::NAMESPACE . Bunny_Fonts::ROUTE . '/abcdef0123/cairo/cairo-arabic-400-normal.woff2' );
+		$request                 = new WP_REST_Request( 'GET', '/' . Rest::REST_NAMESPACE . Bunny_Fonts::ROUTE . '/abcdef0123/cairo/cairo-arabic-400-normal.woff2' );
 		$response                = new WP_REST_Response( "wOF2\x00bytes", 200 );
 		$server->sent['Expires'] = 'Wed, 11 Jan 1984 05:00:00 GMT';
 
@@ -341,7 +341,7 @@ class BunnyFontsTest extends WP_UnitTestCase {
 	 */
 	private function get_file( string $check, string $family, string $file ): WP_REST_Response {
 		wp_set_current_user( 0 );
-		$response = rest_get_server()->dispatch( new WP_REST_Request( 'GET', '/' . Rest::NAMESPACE . Bunny_Fonts::ROUTE . "/$check/$family/$file" ) );
+		$response = rest_get_server()->dispatch( new WP_REST_Request( 'GET', '/' . Rest::REST_NAMESPACE . Bunny_Fonts::ROUTE . "/$check/$family/$file" ) );
 		$current  = get_current_user_id();
 		wp_set_current_user( 0 );
 		if ( in_array( $response->get_status(), array( 401, 403 ), true ) ) {

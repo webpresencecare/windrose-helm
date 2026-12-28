@@ -47,7 +47,7 @@ final class Bunny_Fonts {
 	/** Collection slug. */
 	public const SLUG = 'bunny-fonts';
 
-	/** Route under Rest::NAMESPACE. */
+	/** Route under Rest::REST_NAMESPACE. */
 	public const ROUTE = '/bunny-fonts';
 
 	/** Nonce action of the file addresses. */
@@ -148,7 +148,7 @@ final class Bunny_Fonts {
 	 */
 	public static function register_route(): void {
 		register_rest_route(
-			Rest::NAMESPACE,
+			Rest::REST_NAMESPACE,
 			self::ROUTE . '/(?P<check>[0-9a-f]{10})/(?P<family>[a-z0-9-]{1,80})/(?P<file>[a-z0-9-]{1,160}\.woff2)',
 			array(
 				'methods'             => WP_REST_Server::READABLE,
@@ -193,7 +193,7 @@ final class Bunny_Fonts {
 		if ( ! is_array( $data ) || ! isset( $data['font_families'] ) || ! is_array( $data['font_families'] ) ) {
 			return $response;
 		}
-		$prefix = rest_url( Rest::NAMESPACE . self::ROUTE . '/' . wp_create_nonce( self::NONCE ) . '/' );
+		$prefix = rest_url( Rest::REST_NAMESPACE . self::ROUTE . '/' . wp_create_nonce( self::NONCE ) . '/' );
 		foreach ( $data['font_families'] as $i => $family ) {
 			$faces = $family['font_family_settings']['fontFace'] ?? null;
 			if ( ! is_array( $faces ) ) {
@@ -296,7 +296,7 @@ final class Bunny_Fonts {
 	 */
 	public static function serve_file( $served, $result, $request, $server ) {
 		if ( $served || ! $result instanceof WP_REST_Response || ! $request instanceof WP_REST_Request || ! $server instanceof WP_REST_Server
-			|| ! str_starts_with( $request->get_route(), '/' . Rest::NAMESPACE . self::ROUTE . '/' )
+			|| ! str_starts_with( $request->get_route(), '/' . Rest::REST_NAMESPACE . self::ROUTE . '/' )
 			|| 200 !== $result->get_status() || ! is_string( $result->get_data() ) ) {
 			return $served;
 		}

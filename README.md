@@ -147,7 +147,7 @@ PHPUnit runs in multisite mode on its own test database, never on a site's data.
 wp i18n make-pot . languages/windrose-helm.pot --exclude=node_modules,vendor,tests,src,bin,stubs,dist --headers='{"Report-Msgid-Bugs-To":"https://github.com/webpresencecare/windrose-helm/issues"}'
 ```
 
-**On GitHub** (`.github/workflows/ci.yml`, every push to `main` and every pull request): `php -l` on PHP 8.4 and 8.5, PHPCS, PHPStan (PHP 8.4), JavaScript and style lint with a fresh build equal to the committed `build/`, PHPUnit multisite on PHP 8.4 and 8.5 against the newest WordPress release and against the nightly (`bin/install-wp-tests.sh`). Wait for the green tick on the commit before tagging a release. `composer.json` only installs these check tools. Playwright stays local (it needs a running network).
+**On GitHub** (`.github/workflows/ci.yml`, every push to `main` and every pull request): `php -l` on PHP 8.4, 8.5 and 8.6, PHPCS, PHPStan (PHP 8.4), JavaScript and style lint with a fresh build equal to the committed `build/`, PHPUnit multisite on PHP 8.4, 8.5 and 8.6 against the newest WordPress release and against the nightly (`bin/install-wp-tests.sh`). Wait for the green tick on the commit before tagging a release. `composer.json` only installs these check tools. Playwright stays local (it needs a running network).
 
 To give another Windrose plugin the same checks, copy these files from this repository into it and change what the brackets name: `.github/workflows/`, `composer.json` (the package name), `phpunit.xml.dist`, `phpcs.xml.dist` (the text domain and the prefixes), `phpstan.neon.dist`, `tests/phpunit/bootstrap.php` (the main file's name), `bin/install-wp-tests.sh` and `bin/build-zip.sh`.
 
